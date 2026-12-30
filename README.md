@@ -1,49 +1,10 @@
 # Agentic 75
 
-The Blind 75 for agentic engineering interviews: the best problems for interviews where you work with an AI agent, picked by the people who take them and give them.
+**Curated list of top agentic engineering interview questions to save your time.**
 
-I couldn't find one good list, just good problems scattered everywhere. So I'm collecting them here. I'm not the expert. I'm hoping you are.
+Like the Blind 75, for interviews where you work with an AI agent. The first 10 are here, and the list is growing to 75 with [your help](#help-pick-the-rest).
 
-**10 of 75 so far.** [Add yours in a minute.](#help-pick-the-rest)
-
-[Why this exists](#why-this-exists) · [How companies run it](#how-companies-run-it) · [What they look for](#what-they-look-for) · [The list](#the-list) · [How to practice](#how-to-practice) · [More practice](#more-good-practice) · [Help](#help-pick-the-rest) · [Questions](#questions)
-
-## Why this exists
-
-Coding interviews are changing, and nobody agrees on how. [CoderPad's 2026 survey](https://coderpad.io/survey-reports/coderpad-state-of-tech-hiring-2026/) asked recruiters and hiring leaders whether AI is allowed in their interviews and assessments:
-
-| Allowed with limits | Allowed broadly | Case by case | Not allowed |
-| --- | --- | --- | --- |
-| 29% | 17% | 20% | 34% |
-
-[Nyrion](https://nyrion.ai/research/ai-coding-interviews-2026), which sells interview practice, counts 24 companies with an AI coding round, up from 2 in June 2025. I haven't found anyone who measures how many let you use a full agent.
-
-## How companies run it
-
-Only what companies have written themselves. Formats change, so ask your recruiter.
-
-| Company | What you do | Date |
-| --- | --- | --- |
-| [Omnea](https://www.omnea.co/blog/how-we-redesigned-our-technical-coding-interview-for-the-ai-era) | Start from a weak solution, find what's wrong with it and build something better for a real user | Nov 2026 |
-| [Jane Street](https://blog.janestreet.com/software-engineering-interviews-are-changing-a-little/) | Trying new campus rounds on design, checking code and using LLMs. Most rounds are still without AI | Nov 2026 |
-| [TechEmpower](https://www.techempower.com/blog/2026/09/11/hiring-in-the-age-of-agentic-ai/) | Explain old code, question an incomplete spec, get a codebase ready for agents and review an agent's work | Sep 2026 |
-| [Applied Intuition](https://www.appliedintuition.com/engineering-blog/hiring-engineers-age-of-agents) | Design a system in 45 minutes, build it in two hours with any AI model, then demo it. The phone screen is without AI | Jul 2026 |
-| [Cerebras](https://www.cerebras.ai/blog/hiring-engineers-for-an-ai-native-world) | Realistic tasks with several steps, such as exploring a small repo or extending a service. You're told in advance which rounds use AI | Jul 2026 |
-| [Sierra](https://sierra.ai/blog/the-ai-native-interview) | Plan a product with the interviewer, build it in two hours with your own tools, then walk through it | Apr 2026 |
-| [Anthropic](https://www.anthropic.com/engineering/AI-resistant-technical-evaluations) | A performance engineering take-home where AI is allowed. Other take-homes are without AI unless they say so | Jan 2026 |
-| [Canva](https://www.canva.dev/blog/engineering/yes-you-can-use-ai-in-our-interviews/) | Solve a big, vague, realistic problem with your own AI tools | Jun 2025 |
-
-Know another one? [Add it.](https://github.com/scottgriffinm/agentic-75/issues/new/choose)
-
-## What they look for
-
-The same things come up again and again in those posts:
-
-1. **You understand the problem first.** You ask about what's missing before you hand anything to the agent.
-2. **You split up the work.** The agent gets clear pieces, and the plan stays yours.
-3. **You check it.** You run it early, try the awkward cases and don't trust work because it looks finished.
-4. **You catch mistakes.** You notice when the agent is confidently wrong, and you push back.
-5. **You can explain it.** Every line you keep is yours, whoever typed it.
+[The list](#the-list) · [How to practice](#how-to-practice) · [Why now](#why-now) · [How companies run it](#how-companies-run-it) · [What they look for](#what-they-look-for) · [More practice](#more-good-practice) · [Help](#help-pick-the-rest) · [Questions](#questions)
 
 ## The list
 
@@ -82,6 +43,52 @@ The hidden tests check things the task only hints at. Pass them and the next par
 
 **Passing isn't the goal.** A strong agent can pass many of these from the task alone. An interviewer is watching you, so practice that part: say what you expect before the agent answers, find what it missed, and answer the questions at the end out loud, without it.
 
+## Why now
+
+Companies with a coding round where you can use AI, by when each was first seen in public:
+
+```mermaid
+xychart-beta
+    x-axis ["Jun 2025", "Sep 2025", "Dec 2025", "Mar 2026", "Jun 2026", "Sep 2026", "Dec 2026"]
+    y-axis "Companies" 0 --> 25
+    bar [2, 4, 8, 13, 18, 23, 24]
+```
+
+Counted from [Nyrion's list](https://nyrion.ai/research/ai-coding-interviews-2026). They sell interview practice, and it only includes companies they found.
+
+- **Google** is [piloting interviews with Gemini](https://finance.yahoo.com/sectors/technology/articles/asking-kid-math-test-without-151500986.html), and a spokesperson confirmed it to Business Insider in 2026.
+- **Meta** [told employees](https://www.404media.co/meta-is-going-to-let-job-candidates-use-ai-during-coding-tests/) in July 2025 that some candidates would get an AI assistant.
+- **Hiring teams are split.** In [CoderPad's 2026 survey](https://coderpad.io/survey-reports/coderpad-state-of-tech-hiring-2026/), 46% allow AI in interviews, 34% don't, and 20% decide case by case.
+
+I couldn't find one good list to practice for this, just good problems scattered everywhere. So I'm collecting them here. I'm not the expert. I'm hoping you are.
+
+## How companies run it
+
+Only what companies have written themselves. Formats change, so ask your recruiter.
+
+| Company | What you do | Date |
+| --- | --- | --- |
+| [Omnea](https://www.omnea.co/blog/how-we-redesigned-our-technical-coding-interview-for-the-ai-era) | Start from a weak solution, find what's wrong with it and build something better for a real user | Nov 2026 |
+| [Jane Street](https://blog.janestreet.com/software-engineering-interviews-are-changing-a-little/) | Trying new campus rounds on design, checking code and using LLMs. Most rounds are still without AI | Nov 2026 |
+| [TechEmpower](https://www.techempower.com/blog/2026/09/11/hiring-in-the-age-of-agentic-ai/) | Explain old code, question an incomplete spec, get a codebase ready for agents and review an agent's work | Sep 2026 |
+| [Applied Intuition](https://www.appliedintuition.com/engineering-blog/hiring-engineers-age-of-agents) | Design a system in 45 minutes, build it in two hours with any AI model, then demo it. The phone screen is without AI | Jul 2026 |
+| [Cerebras](https://www.cerebras.ai/blog/hiring-engineers-for-an-ai-native-world) | Realistic tasks with several steps, such as exploring a small repo or extending a service. You're told in advance which rounds use AI | Jul 2026 |
+| [Sierra](https://sierra.ai/blog/the-ai-native-interview) | Plan a product with the interviewer, build it in two hours with your own tools, then walk through it | Apr 2026 |
+| [Anthropic](https://www.anthropic.com/engineering/AI-resistant-technical-evaluations) | A performance engineering take-home where AI is allowed. Other take-homes are without AI unless they say so | Jan 2026 |
+| [Canva](https://www.canva.dev/blog/engineering/yes-you-can-use-ai-in-our-interviews/) | Solve a big, vague, realistic problem with your own AI tools | Jun 2025 |
+
+Know another one? [Add it.](https://github.com/scottgriffinm/agentic-75/issues/new/choose)
+
+## What they look for
+
+The same things come up again and again in those posts:
+
+1. **You understand the problem first.** You ask about what's missing before you hand anything to the agent.
+2. **You split up the work.** The agent gets clear pieces, and the plan stays yours.
+3. **You check it.** You run it early, try the awkward cases and don't trust work because it looks finished.
+4. **You catch mistakes.** You notice when the agent is confidently wrong, and you push back.
+5. **You can explain it.** Every line you keep is yours, whoever typed it.
+
 ## More good practice
 
 Other people got here first and made good things. The best problems from these can join the list, linked and credited to the people who made them.
@@ -116,13 +123,19 @@ Everyone whose idea is used is credited. To write a problem yourself, see [CONTR
 
 ## Questions
 
+**Won't the next AI models have seen these?** Probably, and the solutions are public anyway. That would ruin a benchmark, but here you're the one practicing, not the model. We'll keep updating the problems and swapping out the ones that go stale.
+
 **Who decides what's in the 75?** I do for now, in the open, and anyone can argue with it in the issues. I'd like that to become a group of people who run these interviews.
 
 **Is this official?** No. No company here has endorsed it.
 
 **What's in it for you?** I'm also making a paid practice app that uses these problems. The list stays free either way.
 
-**Can I use these to interview people?** Yes. The solutions are public, so change them first.
+**Can I use these to interview people?** Yes, but give them a twist first, so nobody has seen your version. Have an agent plant a new bug:
+
+> Add one realistic bug to this code, the kind a good engineer could miss in review. Don't add comments or hints. Then write a test that fails because of it and passes without it, and show the test only to me.
+
+Run the test yourself before you use it, because agents sometimes plant a bug that isn't one.
 
 ## License
 
