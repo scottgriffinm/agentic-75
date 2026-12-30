@@ -52,7 +52,7 @@ and interview me on the problems, one by one.
 Follow INTERVIEW.md.
 ```
 
-Your agent becomes the interviewer. Solve the problem with a second agent in another window.
+Your agent becomes the interviewer, and starts a second agent for you to work with.
 
 ## How companies run agentic interviews
 

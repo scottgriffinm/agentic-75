@@ -1,18 +1,24 @@
 """Practice a problem with your own coding agent.
 
-python3 practice.py               see the problems
-python3 practice.py start cache   put a problem on your desk
-python3 practice.py check cache   run the hidden tests
-python3 practice.py pages         write the page of every problem
+python3 practice.py                    see the problems
+python3 practice.py start cache        put a problem on your desk
+python3 practice.py open cache claude  open your agent there in a new window
+python3 practice.py check cache        run the hidden tests
+python3 practice.py pages              write the page of every problem
 """
 import json
+import os
+import shlex
 import shutil
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
+from shutil import which
 
 ROOT = Path(__file__).resolve().parent
 PROBLEMS = ROOT / "problems"
+WINDOWS = {"darwin": ["open"], "linux": ["x-terminal-emulator -e", "gnome-terminal --", "konsole -e", "xterm -e"]}
 DESKS = ROOT.parent / "agentic-75-practice"
 
 
@@ -92,6 +98,23 @@ def start(name, desk):
     open_part(name, desk, 1)
 
 
+def launch(command):
+    subprocess.Popen(command, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
+
+
+def open_agent(agent, desk, system=sys.platform):
+    """Open the agent in a new terminal window, and return whether that was possible."""
+    window = next((w.split() for w in WINDOWS.get(system, []) if which(w.split()[0])), None)
+    if not window or not which(agent):
+        return False
+    script = Path(tempfile.mkdtemp()) / "agent.command"
+    lines = ["#!/bin/sh", f"export PATH={shlex.quote(os.environ['PATH'])}", f"cd {shlex.quote(str(desk))} && exec {shlex.quote(agent)}"]
+    script.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    script.chmod(0o700)
+    launch([*window, str(script)])
+    return True
+
+
 def check(name, desk):
     part = current(desk)
     command = [sys.executable, "-B", ROOT / "run_checks.py", PROBLEMS / name / "hidden_tests.py", str(part)]
@@ -112,6 +135,11 @@ def main(args):
     elif args[0] == "start" and len(args) == 2:
         start(args[1], DESKS / args[1])
         print(f"Open your agent in {DESKS / args[1]} and read TASK.md")
+    elif args[0] == "open" and len(args) == 3:
+        current(DESKS / args[1])
+        if not open_agent(args[2], DESKS / args[1]):
+            raise SystemExit(f"Couldn't open {args[2]} in a new window.")
+        print(f"{args[2]} is open in {DESKS / args[1]}")
     elif args[0] == "check" and len(args) == 2:
         desk = DESKS / args[1]
         load(args[1])

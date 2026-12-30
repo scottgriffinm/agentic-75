@@ -6,6 +6,7 @@ import time
 import unittest
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from unittest import mock
 
 import practice
 
@@ -56,6 +57,27 @@ class Practice(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 practice.start("cache", desk)
 
+    def test_your_agent_opens_in_the_practice_folder(self):
+        for system, opener in (("darwin", "open"), ("linux", "xterm")):
+            with self.subTest(system), tempfile.TemporaryDirectory() as home:
+                desk = Path(home) / "it's here"
+                desk.mkdir()
+                launch = mock.Mock()
+                with mock.patch.multiple(practice, which=lambda name: name in (opener, "pwd"), launch=launch):
+                    self.assertTrue(practice.open_agent("pwd", desk, system))
+                command = launch.call_args.args[0]
+                self.assertEqual(command[0], opener)
+                run = subprocess.run([command[-1]], capture_output=True, text=True)
+                self.assertIn("it's here", run.stdout)
+                self.assertEqual(list(desk.iterdir()), [])
+
+    def test_says_when_your_agent_cannot_be_opened(self):
+        with mock.patch.object(practice, "launch"):
+            with mock.patch.object(practice, "which", lambda name: name == "open"):
+                self.assertFalse(practice.open_agent("claude", Path("."), "darwin"))
+            with mock.patch.object(practice, "which", lambda name: None):
+                self.assertFalse(practice.open_agent("pwd", Path("."), "linux"))
+
     def test_the_desk_never_holds_the_answers(self):
         with tempfile.TemporaryDirectory() as home:
             for name in practice.names():
@@ -102,7 +124,7 @@ class Practice(unittest.TestCase):
 
     def test_the_interviewer_knows_what_to_do(self):
         guide = (practice.ROOT / "INTERVIEW.md").read_text(encoding="utf-8")
-        for command in ("practice.py start", "practice.py check", "## The next problem"):
+        for command in ("practice.py start", "practice.py open", "practice.py check", "## The next problem"):
             self.assertIn(command, guide)
         self.assertIn("INTERVIEW.md", (practice.ROOT / "README.md").read_text(encoding="utf-8"))
         for name in practice.names():
