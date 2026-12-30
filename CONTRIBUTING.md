@@ -2,15 +2,21 @@
 
 The easiest way to help is to [open an issue](https://github.com/scottgriffinm/agentic-75/issues/new/choose). You don't need to write code.
 
-## Add a company or a link
+## Add a company
 
-Edit `README.md` and open a pull request. For a company, link to a page the company wrote itself.
+Edit [COMPANIES.md](COMPANIES.md) and add a row to the table in `README.md`. Write down the steps in order, the rules about AI and what the company looks for, and link to where it says so. If something isn't public, say that.
 
 ## Write a problem
 
-Open an issue first, so we can talk about the idea before you spend an evening on it. Then copy the shape of [problems/cache](problems/cache):
+Open an issue first, so we can talk about the idea before you spend an evening on it. Then pick a type and copy the shape of the example:
 
-- `problem.json`: the task, two follow-ups, and three questions an interviewer might ask
+- **Build:** like [Order Updates](problems/updates). Start from almost nothing, and leave the design open. The tests should only check what a user would notice.
+- **Fix:** like [Cache](problems/cache). Start from a small project where something is wrong.
+- **Review:** like [Discount Codes](problems/discounts). Start from a change that looks finished and passes its own tests, but isn't ready. `change.diff` shows the change.
+
+A good problem has something an agent is likely to miss, and a person can find by thinking about who uses it. Every problem has:
+
+- `problem.json`: the task, one or two follow-ups, and three questions an interviewer might ask
 - `1`: the starting code. `2` and `3`: files the follow-ups add, if any
 - `hidden_tests.py`: the checks for the task and each follow-up
 - `solution`: one good answer to all of it

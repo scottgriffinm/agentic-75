@@ -1,8 +1,8 @@
 {
   "title": "Job Scheduler",
   "about": "Run a company's nightly jobs in the right order",
+  "kind": "Fix",
   "level": "Hard",
-  "minutes": 15,
   "parts": [
     {
       "summary": "Every night a company runs a list of jobs, and some of them start before the jobs they need. Direct your agent to find out why and fix it.",

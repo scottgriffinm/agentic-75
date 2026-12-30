@@ -1,6 +1,6 @@
 # Split Expenses
 
-Easy · [All problems](../../README.md#problems)
+Fix · Easy · [All problems](../../README.md#problems)
 
 Friends share the costs of a trip, but at the end the app says they owe the wrong amounts. Direct your agent to find out why and fix it.
 

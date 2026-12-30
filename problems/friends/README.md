@@ -1,6 +1,6 @@
 # Friend Suggestions
 
-Medium · [All problems](../../README.md#problems)
+Fix · Medium · [All problems](../../README.md#problems)
 
 A social app suggested people that users had blocked. Direct your agent to find out why and fix it.
 

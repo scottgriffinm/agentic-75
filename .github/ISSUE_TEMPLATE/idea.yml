@@ -8,6 +8,14 @@ body:
       description: A few sentences is enough. A link to a problem you like works too.
     validations:
       required: true
+  - type: dropdown
+    attributes:
+      label: What type is it?
+      options:
+        - Build a system
+        - Fix a project
+        - Review a change
+        - Not sure
   - type: input
     attributes:
       label: How should we credit you?

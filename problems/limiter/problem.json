@@ -1,8 +1,8 @@
 {
   "title": "Rate Limiter",
   "about": "Stop one user from slowing a website down for everyone",
+  "kind": "Fix",
   "level": "Medium",
-  "minutes": 10,
   "parts": [
     {
       "summary": "One user sent thousands of requests, and the website stopped answering everyone. Direct your agent to find out why and fix it.",

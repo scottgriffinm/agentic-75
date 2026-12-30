@@ -1,8 +1,8 @@
 {
   "title": "Seat Booking",
   "about": "Stop a cinema from selling the same seat twice",
+  "kind": "Fix",
   "level": "Hard",
-  "minutes": 15,
   "parts": [
     {
       "summary": "A cinema sold the same seat to two people. Direct your agent to find out why and fix it.",

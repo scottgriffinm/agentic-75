@@ -7,7 +7,7 @@
   <img src="images/interview-light.svg" alt="How an agentic interview works: the interviewer gives you a problem and you tell your AI agent what to do. Your AI agent works in the environment, which holds the project's code and tests. The interviewer reviews the code, asks you about it, and gives you the next problem.">
 </picture>
 
-Like the [Blind 75](https://www.teamblind.com/post/New-Year-Gift---Curated-List-of-Top-75-LeetCode-Questions-to-Save-Your-Time-OaM1orEU), but for interviews where you use an AI agent. There are 10 problems so far, and we'd love [your ideas](#contributing) for the rest.
+Like the [Blind 75](https://www.teamblind.com/post/New-Year-Gift---Curated-List-of-Top-75-LeetCode-Questions-to-Save-Your-Time-OaM1orEU), but for interviews where you use an AI agent. There are 12 problems so far, and we'd love [your ideas](#contributing) for the rest.
 
 ## Table of contents
 
@@ -21,18 +21,26 @@ Like the [Blind 75](https://www.teamblind.com/post/New-Year-Gift---Curated-List-
 
 ## Problems
 
-| Problem | Description | Difficulty |
-| :--- | :--- | :--- |
-| [Maze Solver](problems/maze) | Help a robot find the fastest way out of a maze | Easy |
-| [Split Expenses](problems/expenses) | Work out who owes whom after a group trip | Easy |
-| [Cache](problems/cache) | Keep a weather app up to date without paying for extra requests | Easy |
-| [Partial Refunds](problems/refunds) | Stop a payment service from refunding customers twice | Medium |
-| [Product Search](problems/search) | Show the most relevant products first in a shop's search | Medium |
-| [Rate Limiter](problems/limiter) | Stop one user from slowing a website down for everyone | Medium |
-| [Friend Suggestions](problems/friends) | Suggest new friends without showing people the user blocked | Medium |
-| [Seat Booking](problems/seats) | Stop a cinema from selling the same seat twice | Hard |
-| [Transaction Rules](problems/rules) | Block payments made with stolen bank cards | Hard |
-| [Job Scheduler](problems/jobs) | Run a company's nightly jobs in the right order | Hard |
+There are three types, based on what companies ask you to do in real interviews:
+
+- **Build:** design a system, build it with your agent, then keep it working when something changes
+- **Fix:** find out what's wrong in a project and fix it
+- **Review:** decide if code that somebody else's agent wrote is ready to ship
+
+| Problem | Description | Type | Difficulty |
+| :--- | :--- | :--- | :--- |
+| [Maze Solver](problems/maze) | Help a robot find the fastest way out of a maze | Fix | Easy |
+| [Split Expenses](problems/expenses) | Work out who owes whom after a group trip | Fix | Easy |
+| [Cache](problems/cache) | Keep a weather app up to date without paying for extra requests | Fix | Easy |
+| [Partial Refunds](problems/refunds) | Stop a payment service from refunding customers twice | Fix | Medium |
+| [Product Search](problems/search) | Show the most relevant products first in a shop's search | Fix | Medium |
+| [Rate Limiter](problems/limiter) | Stop one user from slowing a website down for everyone | Fix | Medium |
+| [Friend Suggestions](problems/friends) | Suggest new friends without showing people the user blocked | Fix | Medium |
+| [Discount Codes](problems/discounts) | Decide if a coworker’s change to an online shop is ready to ship | Review | Medium |
+| [Seat Booking](problems/seats) | Stop a cinema from selling the same seat twice | Fix | Hard |
+| [Transaction Rules](problems/rules) | Block payments made with stolen bank cards | Fix | Hard |
+| [Job Scheduler](problems/jobs) | Run a company's nightly jobs in the right order | Fix | Hard |
+| [Order Updates](problems/updates) | Design and build a service that tells thousands of shops when an order changes | Build | Hard |
 
 ## How to practice
 
@@ -52,30 +60,39 @@ To practice just one problem, use the prompt on that problem's page. The code yo
 
 ## How companies run agentic interviews
 
-Each link goes to the company's own post about its interviews.
+Click a company to see its interview step by step, what it looks for, and where the information comes from.
 
 | Company | Interview format | Published |
 | :--- | :--- | :--- |
-| [Omnea](https://www.omnea.co/blog/how-we-redesigned-our-technical-coding-interview-for-the-ai-era) | Start from a weak solution, find what's wrong with it and build something better for a real user | Nov 2026 |
-| [Jane Street](https://blog.janestreet.com/software-engineering-interviews-are-changing-a-little/) | Trying new campus rounds on design, checking code and using LLMs. Most rounds are still without AI | Nov 2026 |
-| [TechEmpower](https://www.techempower.com/blog/2026/09/11/hiring-in-the-age-of-agentic-ai/) | Explain old code, question an incomplete spec, get a codebase ready for agents and review an agent's work | Sep 2026 |
-| [Applied Intuition](https://www.appliedintuition.com/engineering-blog/hiring-engineers-age-of-agents) | Design a system in 45 minutes, build it in two hours with any AI model, then demo it. The phone screen is without AI | Jul 2026 |
-| [Cerebras](https://www.cerebras.ai/blog/hiring-engineers-for-an-ai-native-world) | Realistic tasks with several steps, such as exploring a small repo or extending a service. You're told in advance which rounds use AI | Jul 2026 |
-| [Sierra](https://sierra.ai/blog/the-ai-native-interview) | Plan a product with the interviewer, build it in two hours with your own tools, then walk through it | Apr 2026 |
-| [Anthropic](https://www.anthropic.com/engineering/AI-resistant-technical-evaluations) | A performance engineering take-home where AI is allowed. Other take-homes are without AI unless they say so | Jan 2026 |
-| [Canva](https://www.canva.dev/blog/engineering/yes-you-can-use-ai-in-our-interviews/) | Solve a big, vague, realistic problem with your own AI tools | Jun 2025 |
+| [Omnea](COMPANIES.md#omnea) | Start from a weak solution, find what's wrong with it and build something better for a real user | Nov 2026 |
+| [Jane Street](COMPANIES.md#jane-street) | Mostly coding without AI. Some campus rounds now cover design, checking code and using LLMs | Nov 2026 |
+| [TechEmpower](COMPANIES.md#techempower) | Explain old code, question an incomplete spec, get a codebase ready for agents and review an agent's work | Sep 2026 |
+| [Applied Intuition](COMPANIES.md#applied-intuition) | Design a system in 45 minutes, build it in two hours with any AI model, then demo it | Jul 2026 |
+| [Cerebras](COMPANIES.md#cerebras) | Do a realistic task, improve it, then discuss what it needs before real people can use it | Jul 2026 |
+| [Sierra](COMPANIES.md#sierra) | Plan a product with the interviewers, build it in two hours with your own tools, then walk through it | Apr 2026 |
+| [Anthropic](COMPANIES.md#anthropic) | A performance engineering take-home where AI is allowed. Live interviews are without AI unless they say otherwise | Jan 2026 |
+| [Canva](COMPANIES.md#canva) | Solve a big, vague, realistic problem with your own AI tools | Jun 2025 |
+| [Perplexity](COMPANIES.md#perplexity) | Solve one problem with agents in three hours, or build a project in up to nine | No date |
+| [Meta](COMPANIES.md#meta) | Some roles get an AI assistant built into the coding interview | No date |
+| [OpenAI](COMPANIES.md#openai) | A skills test, then four to six hours of interviews. Each round has its own AI rules | No date |
+| [Google](COMPANIES.md#google) | Trying a round where you understand, debug and speed up existing code with Gemini | Reported |
+| [DoorDash](COMPANIES.md#doordash) | Add to a realistic project in 60 minutes with your own agent | Reported |
+| [Shopify](COMPANIES.md#shopify) | Start from an empty repo with any AI tools, and handle new requirements as you go | Reported |
 
-Is your company missing? [Add it here](https://github.com/scottgriffinm/agentic-75/issues/new?template=company.yml).
+"Reported" means it comes from the press, candidates or interview guides, not from a page the company wrote. Is your company missing? [Add it here](https://github.com/scottgriffinm/agentic-75/issues/new?template=company.yml).
 
 ## Skills companies look for
 
 | Skill | Sources |
 | :--- | :--- |
-| Understanding the problem and asking questions before building | [Canva](https://www.canva.dev/blog/engineering/ai-interview-success/), [Cerebras](https://www.cerebras.ai/blog/hiring-engineers-for-an-ai-native-world), [Omnea](https://www.omnea.co/blog/how-we-redesigned-our-technical-coding-interview-for-the-ai-era), [TechEmpower](https://www.techempower.com/blog/2026/09/11/hiring-in-the-age-of-agentic-ai/), [CoderPad](https://coderpad.io/blog/interviewing/5-skills-of-the-future-developer-a-framework-for-evaluating-ai-fluency/) |
+| Understanding the problem before building | [Canva](https://www.canva.dev/blog/engineering/ai-interview-success/), [Cerebras](https://www.cerebras.ai/blog/hiring-engineers-for-an-ai-native-world), [Omnea](https://www.omnea.co/blog/how-we-redesigned-our-technical-coding-interview-for-the-ai-era), [TechEmpower](https://www.techempower.com/blog/2026/09/11/hiring-in-the-age-of-agentic-ai/), [CoderPad](https://coderpad.io/blog/interviewing/5-skills-of-the-future-developer-a-framework-for-evaluating-ai-fluency/) |
 | Giving the agent clear direction | [Canva](https://www.canva.dev/blog/engineering/ai-interview-success/), [Cerebras](https://www.cerebras.ai/blog/hiring-engineers-for-an-ai-native-world), [Omnea](https://www.omnea.co/blog/how-we-redesigned-our-technical-coding-interview-for-the-ai-era), [CoderPad](https://coderpad.io/blog/interviewing/5-skills-of-the-future-developer-a-framework-for-evaluating-ai-fluency/) |
 | Testing the agent's work and catching its mistakes | [Canva](https://www.canva.dev/blog/engineering/ai-interview-success/), [Cerebras](https://www.cerebras.ai/blog/hiring-engineers-for-an-ai-native-world), [Omnea](https://www.omnea.co/blog/how-we-redesigned-our-technical-coding-interview-for-the-ai-era), [TechEmpower](https://www.techempower.com/blog/2026/09/11/hiring-in-the-age-of-agentic-ai/), [CoderPad](https://coderpad.io/blog/interviewing/5-skills-of-the-future-developer-a-framework-for-evaluating-ai-fluency/) |
 | Explaining the code and the decisions behind it | [Canva](https://www.canva.dev/blog/engineering/ai-interview-success/), [Cerebras](https://www.cerebras.ai/blog/hiring-engineers-for-an-ai-native-world), [Sierra](https://sierra.ai/blog/the-ai-native-interview), [Applied Intuition](https://www.appliedintuition.com/engineering-blog/hiring-engineers-age-of-agents), [CoderPad](https://coderpad.io/blog/interviewing/5-skills-of-the-future-developer-a-framework-for-evaluating-ai-fluency/) |
 | Choosing what to build and what to leave out | [Canva](https://www.canva.dev/blog/engineering/ai-interview-success/), [Cerebras](https://www.cerebras.ai/blog/hiring-engineers-for-an-ai-native-world), [Omnea](https://www.omnea.co/blog/how-we-redesigned-our-technical-coding-interview-for-the-ai-era), [Sierra](https://sierra.ai/blog/the-ai-native-interview) |
+| Designing a system and thinking about real use | [Applied Intuition](https://www.appliedintuition.com/engineering-blog/hiring-engineers-age-of-agents), [Sierra](https://sierra.ai/blog/the-ai-native-interview), [Cerebras](https://www.cerebras.ai/blog/hiring-engineers-for-an-ai-native-world), [Canva](https://www.canva.dev/blog/engineering/ai-interview-success/), [TechEmpower](https://www.techempower.com/blog/2026/09/11/hiring-in-the-age-of-agentic-ai/), [CoderPad](https://coderpad.io/blog/interviewing/5-skills-of-the-future-developer-a-framework-for-evaluating-ai-fluency/) |
+
+CoderPad makes interview software. The others describe how they hire.
 
 ## How many companies allow AI
 
@@ -113,7 +130,7 @@ More places to practice coding interviews where you can use AI:
 Everyone is welcome, and you don't need to write code:
 
 - [Suggest a problem](https://github.com/scottgriffinm/agentic-75/issues/new?template=idea.yml). A rough idea is enough.
-- [Add your company's interview format](https://github.com/scottgriffinm/agentic-75/issues/new?template=company.yml)
+- [Add your company's interview](https://github.com/scottgriffinm/agentic-75/issues/new?template=company.yml)
 - [Ask a question or report a mistake](https://github.com/scottgriffinm/agentic-75/issues/new)
 
 We credit everyone whose idea we use. Please only share questions you're allowed to share. To write a problem yourself, see [CONTRIBUTING.md](CONTRIBUTING.md).

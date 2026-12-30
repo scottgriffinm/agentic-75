@@ -1,5 +1,6 @@
 import re
 import shutil
+import subprocess
 import tempfile
 import time
 import unittest
@@ -40,7 +41,7 @@ class Practice(unittest.TestCase):
     def test_every_solution_passes_and_opens_each_part(self):
         for name, (_, parts, _) in self.runs.items():
             with self.subTest(name):
-                self.assertEqual(parts, [(1, []), (2, []), (3, [])])
+                self.assertEqual(parts, [(n, []) for n in range(1, len(practice.load(name)["parts"]) + 1)])
 
     def test_the_task_grows_with_each_part(self):
         for name, (_, _, task) in self.runs.items():
@@ -89,7 +90,7 @@ class Practice(unittest.TestCase):
         self.assertLess(readme.index("## Problems"), readme.index("## How to practice"))
         for name in practice.names():
             problem = practice.load(name)
-            row = f"| [{problem['title']}](problems/{name}) | {problem['about']} | {problem['level']} |"
+            row = f"| [{problem['title']}](problems/{name}) | {problem['about']} | {problem['kind']} | {problem['level']} |"
             self.assertIn(row, readme)
 
     def test_links_inside_the_repo_work(self):
@@ -117,6 +118,40 @@ class Practice(unittest.TestCase):
             with self.subTest(name):
                 self.assertIn("## Follow-up 1", task)
                 self.assertNotIn("## Part", task)
+
+    def test_there_are_three_kinds_of_problems(self):
+        kinds = {name: practice.load(name)["kind"] for name in practice.names()}
+        self.assertEqual(set(kinds.values()), {"Build", "Fix", "Review"})
+        for page in ("README.md", "INTERVIEW.md", "CONTRIBUTING.md"):
+            text = (practice.ROOT / page).read_text(encoding="utf-8")
+            for kind in set(kinds.values()):
+                with self.subTest(page=page, kind=kind):
+                    self.assertIn(f"**{kind}:**", text)
+        for name, kind in kinds.items():
+            self.assertIn(f"\n{kind} · ", practice.page(name))
+
+    def test_a_review_shows_exactly_what_changed(self):
+        for name in practice.names():
+            if practice.load(name)["kind"] != "Review":
+                continue
+            with self.subTest(name), tempfile.TemporaryDirectory() as home:
+                desk = Path(home) / name
+                practice.start(name, desk)
+                undo = ["git", "apply", "-R", "--check", "change.diff"]
+                run = subprocess.run(undo, cwd=desk, capture_output=True, text=True)
+                self.assertEqual(run.returncode, 0, run.stderr)
+
+    def test_every_company_has_its_whole_interview_and_a_source(self):
+        text = (practice.ROOT / "COMPANIES.md").read_text(encoding="utf-8")
+        readme = (practice.ROOT / "README.md").read_text(encoding="utf-8")
+        sections = re.split(r"^### ", text, flags=re.M)[1:]
+        self.assertGreater(len(sections), 10)
+        for section in sections:
+            company = section.splitlines()[0]
+            with self.subTest(company):
+                self.assertRegex(section, r"\*\*Source:\*\* .*https://")
+                self.assertRegex(section, r"\*\*AI:\*\* ")
+                self.assertIn(f"| [{company}](COMPANIES.md#{company.lower().replace(' ', '-')}) |", readme)
 
     def test_the_license_is_there(self):
         self.assertIn("MIT License", (practice.ROOT / "LICENSE").read_text(encoding="utf-8"))

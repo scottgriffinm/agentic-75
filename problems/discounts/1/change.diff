@@ -1,0 +1,121 @@
+diff --git a/checkout.py b/checkout.py
+index 42613c1..a73c0fe 100644
+--- a/checkout.py
++++ b/checkout.py
+@@ -1,3 +1,4 @@
++import codes
+ import orders
+ import payments
+ from customers import account
+@@ -16,12 +17,18 @@ def checkout(request):
+         "id": "o1",
+         "customer": "ana@example.com",
+         "items": {"mug": 2, "poster": 1},
++        "code": "SPRING20",  # optional
+     }
+     """
+     items = request["items"]
+-    if not items or any(item not in PRICES or count < 1 for item, count in items.items()):
++    if not items or any(item not in PRICES for item in items):
+         raise CheckoutError("nothing to buy")
+     total = sum(PRICES[item] * count for item, count in items.items())
++    if request.get("code"):
++        try:
++            total -= codes.redeem(request["code"], request["customer"], total)
++        except codes.CodeError as error:
++            raise CheckoutError(str(error))
+     try:
+         payments.charge(request["id"], total)
+     except payments.Declined:
+diff --git a/codes.py b/codes.py
+new file mode 100644
+index 0000000..10782ff
+--- /dev/null
++++ b/codes.py
+@@ -0,0 +1,33 @@
++from datetime import date
++
++import clock
++
++CODES = {
++    "SPRING20": {"percent": 20, "last_day": date(2027, 3, 31)},
++    "TENOFF": {"amount": 1000, "last_day": date(2027, 6, 30)},
++}
++
++_used = set()
++
++
++class CodeError(Exception):
++    pass
++
++
++def redeem(code, customer, total):
++    """Use a code and return how many cents it takes off."""
++    rule = CODES.get(code.strip().upper())
++    if rule is None:
++        raise CodeError("no such code")
++    if clock.today() >= rule["last_day"]:
++        raise CodeError("this code has ended")
++    if (code, customer) in _used:
++        raise CodeError("you already used this code")
++    _used.add((code, customer))
++    if "percent" in rule:
++        return total * rule["percent"] // 100
++    return rule["amount"]
++
++
++def clear():
++    _used.clear()
+diff --git a/test_codes.py b/test_codes.py
+new file mode 100644
+index 0000000..9d42486
+--- /dev/null
++++ b/test_codes.py
+@@ -0,0 +1,47 @@
++import unittest
++from datetime import date
++
++import clock
++import codes
++import orders
++import payments
++from checkout import CheckoutError, checkout
++
++
++def request(code, id="o1", customer="ana@example.com", **items):
++    return {"id": id, "customer": customer, "items": items, "code": code}
++
++
++class CodeTests(unittest.TestCase):
++    def setUp(self):
++        clock.set_today(date(2027, 3, 10))
++        codes.clear()
++        orders.clear()
++        payments.clear()
++
++    def test_percent_off(self):
++        checkout(request("SPRING20", shirt=1))
++        self.assertEqual(payments.paid("o1"), 1920)
++
++    def test_amount_off(self):
++        checkout(request("TENOFF", shirt=1))
++        self.assertEqual(payments.paid("o1"), 1400)
++
++    def test_small_letters(self):
++        checkout(request("spring20", shirt=1))
++        self.assertEqual(payments.paid("o1"), 1920)
++
++    def test_code_ends_on_its_last_day(self):
++        clock.set_today(date(2027, 3, 31))
++        with self.assertRaises(CheckoutError):
++            checkout(request("SPRING20", shirt=1))
++
++    def test_code_works_once_for_each_customer(self):
++        checkout(request("SPRING20", shirt=1))
++        with self.assertRaises(CheckoutError):
++            checkout(request("SPRING20", id="o2", shirt=1))
++        checkout(request("SPRING20", id="o3", customer="ben@example.com", shirt=1))
++
++    def test_unknown_code(self):
++        with self.assertRaises(CheckoutError):
++            checkout(request("SPRING99", shirt=1))

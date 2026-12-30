@@ -1,6 +1,6 @@
 # Product Search
 
-Medium · [All problems](../../README.md#problems)
+Fix · Medium · [All problems](../../README.md#problems)
 
 People who search the shop for shoes see socks first. Direct your agent to find out why and fix it.
 

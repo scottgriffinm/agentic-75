@@ -1,6 +1,6 @@
 # Maze Solver
 
-Easy · [All problems](../../README.md#problems)
+Fix · Easy · [All problems](../../README.md#problems)
 
 A robot gets out of every maze, but it often takes the long way. Direct your agent to find out why and fix it.
 

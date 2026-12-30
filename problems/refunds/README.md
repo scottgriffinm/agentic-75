@@ -1,6 +1,6 @@
 # Partial Refunds
 
-Medium · [All problems](../../README.md#problems)
+Fix · Medium · [All problems](../../README.md#problems)
 
 Some customers were refunded twice for the same payment. Direct your agent to find out why and fix it.
 

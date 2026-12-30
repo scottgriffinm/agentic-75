@@ -1,8 +1,8 @@
 {
   "title": "Split Expenses",
   "about": "Work out who owes whom after a group trip",
+  "kind": "Fix",
   "level": "Easy",
-  "minutes": 5,
   "parts": [
     {
       "summary": "Friends share the costs of a trip, but at the end the app says they owe the wrong amounts. Direct your agent to find out why and fix it.",

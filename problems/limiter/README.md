@@ -1,6 +1,6 @@
 # Rate Limiter
 
-Medium · [All problems](../../README.md#problems)
+Fix · Medium · [All problems](../../README.md#problems)
 
 One user sent thousands of requests, and the website stopped answering everyone. Direct your agent to find out why and fix it.
 

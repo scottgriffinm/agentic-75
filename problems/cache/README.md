@@ -1,6 +1,6 @@
 # Cache
 
-Easy · [All problems](../../README.md#problems)
+Fix · Easy · [All problems](../../README.md#problems)
 
 The weather app sometimes shows yesterday’s forecast. Direct your agent to find out why and fix it.
 

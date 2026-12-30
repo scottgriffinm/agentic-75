@@ -1,8 +1,8 @@
 {
   "title": "Product Search",
   "about": "Show the most relevant products first in a shop's search",
+  "kind": "Fix",
   "level": "Medium",
-  "minutes": 10,
   "parts": [
     {
       "summary": "People who search the shop for shoes see socks first. Direct your agent to find out why and fix it.",

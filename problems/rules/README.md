@@ -1,6 +1,6 @@
 # Transaction Rules
 
-Hard · [All problems](../../README.md#problems)
+Fix · Hard · [All problems](../../README.md#problems)
 
 A bank approved payments with cards that were reported stolen. Direct your agent to find out why and fix it.
 

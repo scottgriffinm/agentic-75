@@ -59,7 +59,7 @@ def task(problem, part):
 def page(name):
     problem = load(name)
     first, *later = problem["parts"]
-    lines = [f"# {problem['title']}", "", f"{problem['level']} · [All problems](../../README.md#problems)", ""]
+    lines = [f"# {problem['title']}", "", f"{problem['kind']} · {problem['level']} · [All problems](../../README.md#problems)", ""]
     lines += describe(first) + ["", "## Practice", "", "Paste this into your coding agent, and it will interview you on this problem:", ""]
     lines += ["```text", prompt(name), "```", "", "## Follow-ups", ""]
     for number, stage in enumerate(later, 1):
@@ -108,7 +108,7 @@ def main(args):
     if not args:
         for name in names():
             problem = load(name)
-            print(f"{name:10} {problem['level']:7} {problem['about']}")
+            print(f"{name:10} {problem['kind']:7} {problem['level']:7} {problem['about']}")
     elif args[0] == "start" and len(args) == 2:
         start(args[1], DESKS / args[1])
         print(f"Open your agent in {DESKS / args[1]} and read TASK.md")
