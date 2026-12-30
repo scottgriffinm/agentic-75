@@ -1,6 +1,6 @@
 # Transaction Rules
 
-🔴 Hard · Fraud detection · [All problems](../../README.md#problems)
+Hard · [All problems](../../README.md#problems)
 
 A bank approved payments with cards that were reported stolen. Direct your agent to find out why and fix it.
 
@@ -14,14 +14,18 @@ For example:
 - 3.00 with a stolen card → block
 - 3.00 from another country → approve
 
-```bash
-python3 practice.py start rules
+## Practice
+
+Paste this into your coding agent:
+
+```text
+Clone https://github.com/scottgriffinm/agentic-75 and interview me on Transaction Rules. Follow INTERVIEW.md.
 ```
 
-Finish each part before you open the next one.
+## Follow-ups
 
 <details>
-<summary>Part 2: Catch thieves who test a card</summary>
+<summary>Follow-up 1: Catch thieves who test a card</summary>
 
 Thieves try out a card with many small payments before they buy something big.
 
@@ -36,7 +40,7 @@ For example:
 </details>
 
 <details>
-<summary>Part 3: Report a stolen card</summary>
+<summary>Follow-up 2: Report a stolen card</summary>
 
 Owners often notice hours later that their card is gone. Add report(card, since), with the time the card was stolen. It returns the ids of the approved payments that the bank has to pay back, oldest first.
 
@@ -52,7 +56,7 @@ For example:
 </details>
 
 <details>
-<summary>What an interviewer might ask you afterwards</summary>
+<summary>Questions an interviewer might ask</summary>
 
 - Payments arrive late and out of order. Which of your rules depends on the order?
 - An owner reports the card twice with different times. Walk me through what happens.
@@ -60,6 +64,8 @@ For example:
 
 </details>
 
+## Files
+
 [Starting code](1) · [Hidden tests](hidden_tests.py) · [Solution](solution)
 
-Is something wrong or unfair here? [Tell us.](https://github.com/scottgriffinm/agentic-75/issues/new/choose)
+Found a mistake or have a better idea? [Let us know](https://github.com/scottgriffinm/agentic-75/issues/new/choose).

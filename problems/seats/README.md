@@ -1,6 +1,6 @@
 # Seat Booking
 
-🔴 Hard · Concurrency · [All problems](../../README.md#problems)
+Hard · [All problems](../../README.md#problems)
 
 A cinema sold the same seat to two people. Direct your agent to find out why and fix it.
 
@@ -13,14 +13,18 @@ For example:
 - Ana and Ben both book A1 → one gets A1, the other gets BookingError
 - Ana books A1 while Ben books A2 → both get their seats
 
-```bash
-python3 practice.py start seats
+## Practice
+
+Paste this into your coding agent:
+
+```text
+Clone https://github.com/scottgriffinm/agentic-75 and interview me on Seat Booking. Follow INTERVIEW.md.
 ```
 
-Finish each part before you open the next one.
+## Follow-ups
 
 <details>
-<summary>Part 2: Hold seats</summary>
+<summary>Follow-up 1: Hold seats</summary>
 
 People lose their seats while they look for their card. Add hold(request), which takes the same request as book().
 
@@ -36,7 +40,7 @@ For example:
 </details>
 
 <details>
-<summary>Part 3: Take payment</summary>
+<summary>Follow-up 2: Take payment</summary>
 
 book() now has to take 12.00 for each seat, using charge() in the new file payments.py.
 
@@ -51,7 +55,7 @@ For example:
 </details>
 
 <details>
-<summary>What an interviewer might ask you afterwards</summary>
+<summary>Questions an interviewer might ask</summary>
 
 - Two people press Book in the same millisecond. Show me the line that stops the second one.
 - A payment succeeds, but the hold ran out while it was going through. What does the customer see?
@@ -59,6 +63,8 @@ For example:
 
 </details>
 
+## Files
+
 [Starting code](1) · [Hidden tests](hidden_tests.py) · [Solution](solution)
 
-Is something wrong or unfair here? [Tell us.](https://github.com/scottgriffinm/agentic-75/issues/new/choose)
+Found a mistake or have a better idea? [Let us know](https://github.com/scottgriffinm/agentic-75/issues/new/choose).

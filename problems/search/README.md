@@ -1,6 +1,6 @@
 # Product Search
 
-🟡 Medium · Search ranking · [All problems](../../README.md#problems)
+Medium · [All problems](../../README.md#problems)
 
 People who search the shop for shoes see socks first. Direct your agent to find out why and fix it.
 
@@ -13,14 +13,18 @@ For example:
 - shoes → Running shoes, then Socks to wear with shoes
 - red shoes → only products with both words
 
-```bash
-python3 practice.py start search
+## Practice
+
+Paste this into your coding agent:
+
+```text
+Clone https://github.com/scottgriffinm/agentic-75 and interview me on Product Search. Follow INTERVIEW.md.
 ```
 
-Finish each part before you open the next one.
+## Follow-ups
 
 <details>
-<summary>Part 2: Forgive typing mistakes</summary>
+<summary>Follow-up 1: Forgive typing mistakes</summary>
 
 One search in ten finds nothing because of a typing mistake.
 
@@ -36,7 +40,7 @@ For example:
 </details>
 
 <details>
-<summary>Part 3: Sold out and sponsored products</summary>
+<summary>Follow-up 2: Sold out and sponsored products</summary>
 
 Products can now have "sold_out": True, and brands can pay for "sponsored": True to be shown first.
 
@@ -51,7 +55,7 @@ For example:
 </details>
 
 <details>
-<summary>What an interviewer might ask you afterwards</summary>
+<summary>Questions an interviewer might ask</summary>
 
 - Two rules disagree about which product comes first. How did you decide?
 - What gets slow when the shop has a million products?
@@ -59,6 +63,8 @@ For example:
 
 </details>
 
+## Files
+
 [Starting code](1) · [Hidden tests](hidden_tests.py) · [Solution](solution)
 
-Is something wrong or unfair here? [Tell us.](https://github.com/scottgriffinm/agentic-75/issues/new/choose)
+Found a mistake or have a better idea? [Let us know](https://github.com/scottgriffinm/agentic-75/issues/new/choose).

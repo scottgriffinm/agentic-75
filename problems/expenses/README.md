@@ -1,6 +1,6 @@
 # Split Expenses
 
-🟢 Easy · Money and rounding · [All problems](../../README.md#problems)
+Easy · [All problems](../../README.md#problems)
 
 Friends share the costs of a trip, but at the end the app says they owe the wrong amounts. Direct your agent to find out why and fix it.
 
@@ -13,14 +13,18 @@ For example:
 - Ana pays 10.00 for Ana, Ben and Cem → ana 6.66, ben -3.33, cem -3.33
 - Ana pays 10.00 for Ben → ana 10.00, ben -10.00
 
-```bash
-python3 practice.py start expenses
+## Practice
+
+Paste this into your coding agent:
+
+```text
+Clone https://github.com/scottgriffinm/agentic-75 and interview me on Split Expenses. Follow INTERVIEW.md.
 ```
 
-Finish each part before you open the next one.
+## Follow-ups
 
 <details>
-<summary>Part 2: Settle up</summary>
+<summary>Follow-up 1: Settle up</summary>
 
 Nobody knows who should pay whom. Add settle(expenses), which returns the payments that bring every balance to zero, such as ("ben", "ana", 333).
 
@@ -35,7 +39,7 @@ For example:
 </details>
 
 <details>
-<summary>Part 3: Pay in other currencies</summary>
+<summary>Follow-up 2: Pay in other currencies</summary>
 
 The next trip crosses a border. An expense in another currency has a "rate", such as "1.0837", which turns its amount into euros.
 
@@ -51,7 +55,7 @@ For example:
 </details>
 
 <details>
-<summary>What an interviewer might ask you afterwards</summary>
+<summary>Questions an interviewer might ask</summary>
 
 - Why count in cents and not in euros with decimals?
 - Is your list of payments the shortest one possible? How do you know?
@@ -59,6 +63,8 @@ For example:
 
 </details>
 
+## Files
+
 [Starting code](1) · [Hidden tests](hidden_tests.py) · [Solution](solution)
 
-Is something wrong or unfair here? [Tell us.](https://github.com/scottgriffinm/agentic-75/issues/new/choose)
+Found a mistake or have a better idea? [Let us know](https://github.com/scottgriffinm/agentic-75/issues/new/choose).

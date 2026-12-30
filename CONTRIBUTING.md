@@ -10,10 +10,10 @@ Edit `README.md` and open a pull request. For a company, link to a page the comp
 
 Open an issue first, so we can talk about the idea before you spend an evening on it. Then copy the shape of [problems/cache](problems/cache):
 
-- `problem.json`: the task in three parts, and three questions an interviewer might ask
-- `1`, `2` and `3`: the files each part adds
-- `hidden_tests.py`: the checks for each part
-- `solution`: one good answer to all three parts
+- `problem.json`: the task, two follow-ups, and three questions an interviewer might ask
+- `1`: the starting code. `2` and `3`: files the follow-ups add, if any
+- `hidden_tests.py`: the checks for the task and each follow-up
+- `solution`: one good answer to all of it
 
 Then run:
 

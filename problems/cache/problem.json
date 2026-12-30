@@ -1,7 +1,6 @@
 {
   "title": "Cache",
   "about": "A weather app shows yesterday’s forecast.",
-  "topic": "Caching",
   "level": "Easy",
   "minutes": 5,
   "parts": [

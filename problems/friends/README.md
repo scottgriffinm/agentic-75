@@ -1,6 +1,6 @@
 # Friend Suggestions
 
-🟡 Medium · Privacy · [All problems](../../README.md#problems)
+Medium · [All problems](../../README.md#problems)
 
 A social app suggested people that users had blocked. Direct your agent to find out why and fix it.
 
@@ -13,14 +13,18 @@ For example:
 - Ana and Dia both know Ben and Cem, and Ana and Eva both know Ben → for Ana: dia, eva
 - the same, but Dia has blocked Ana → for Ana: eva
 
-```bash
-python3 practice.py start friends
+## Practice
+
+Paste this into your coding agent:
+
+```text
+Clone https://github.com/scottgriffinm/agentic-75 and interview me on Friend Suggestions. Follow INTERVIEW.md.
 ```
 
-Finish each part before you open the next one.
+## Follow-ups
 
 <details>
-<summary>Part 2: Shorter and fuller lists</summary>
+<summary>Follow-up 1: Shorter and fuller lists</summary>
 
 Some people get hundreds of suggestions and new users get none.
 
@@ -36,7 +40,7 @@ For example:
 </details>
 
 <details>
-<summary>Part 3: Hidden friend lists</summary>
+<summary>Follow-up 2: Hidden friend lists</summary>
 
 Show a reason with every suggestion, and return pairs such as ("dia", "2 friends in common") or ("eva", "Lives in Oslo").
 
@@ -52,7 +56,7 @@ For example:
 </details>
 
 <details>
-<summary>What an interviewer might ask you afterwards</summary>
+<summary>Questions an interviewer might ask</summary>
 
 - Someone hides their friend list. How could a suggestion still give it away?
 - What gets slow when a user has ten thousand friends?
@@ -60,6 +64,8 @@ For example:
 
 </details>
 
+## Files
+
 [Starting code](1) · [Hidden tests](hidden_tests.py) · [Solution](solution)
 
-Is something wrong or unfair here? [Tell us.](https://github.com/scottgriffinm/agentic-75/issues/new/choose)
+Found a mistake or have a better idea? [Let us know](https://github.com/scottgriffinm/agentic-75/issues/new/choose).

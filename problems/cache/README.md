@@ -1,6 +1,6 @@
 # Cache
 
-🟢 Easy · Caching · [All problems](../../README.md#problems)
+Easy · [All problems](../../README.md#problems)
 
 The weather app sometimes shows yesterday’s forecast. Direct your agent to find out why and fix it.
 
@@ -13,14 +13,18 @@ For example:
 - Paris, two hours after the last look → a new forecast
 - Paris, ten minutes later → the saved forecast
 
-```bash
-python3 practice.py start cache
+## Practice
+
+Paste this into your coding agent:
+
+```text
+Clone https://github.com/scottgriffinm/agentic-75 and interview me on Cache. Follow INTERVIEW.md.
 ```
 
-Finish each part before you open the next one.
+## Follow-ups
 
 <details>
-<summary>Part 2: Save fewer cities</summary>
+<summary>Follow-up 1: Save fewer cities</summary>
 
 The app runs out of memory because it saves every city anyone looks up.
 
@@ -35,7 +39,7 @@ For example:
 </details>
 
 <details>
-<summary>Part 3: Work when the service is down</summary>
+<summary>Follow-up 2: Work when the service is down</summary>
 
 The weather service sometimes doesn’t answer, and fetch() in weather.py raises Unavailable.
 
@@ -50,7 +54,7 @@ For example:
 </details>
 
 <details>
-<summary>What an interviewer might ask you afterwards</summary>
+<summary>Questions an interviewer might ask</summary>
 
 - Two people look up the same city at the same moment. How many requests go out?
 - How did you check that a forecast really expires, without waiting an hour?
@@ -58,6 +62,8 @@ For example:
 
 </details>
 
+## Files
+
 [Starting code](1) · [Hidden tests](hidden_tests.py) · [Solution](solution)
 
-Is something wrong or unfair here? [Tell us.](https://github.com/scottgriffinm/agentic-75/issues/new/choose)
+Found a mistake or have a better idea? [Let us know](https://github.com/scottgriffinm/agentic-75/issues/new/choose).

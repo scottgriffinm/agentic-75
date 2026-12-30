@@ -1,6 +1,6 @@
 # Rate Limiter
 
-🟡 Medium · Distributed systems · [All problems](../../README.md#problems)
+Medium · [All problems](../../README.md#problems)
 
 One user sent thousands of requests, and the website stopped answering everyone. Direct your agent to find out why and fix it.
 
@@ -13,14 +13,18 @@ For example:
 - Ana’s 11th request in a minute → False
 - Ben’s first request in that minute → True
 
-```bash
-python3 practice.py start limiter
+## Practice
+
+Paste this into your coding agent:
+
+```text
+Clone https://github.com/scottgriffinm/agentic-75 and interview me on Rate Limiter. Follow INTERVIEW.md.
 ```
 
-Finish each part before you open the next one.
+## Follow-ups
 
 <details>
-<summary>Part 2: Say how long to wait</summary>
+<summary>Follow-up 1: Say how long to wait</summary>
 
 Apps keep trying because they don’t know when they can come back. Add wait(user), which returns the seconds until the user’s next request is allowed.
 
@@ -36,7 +40,7 @@ For example:
 </details>
 
 <details>
-<summary>Part 3: Run on several servers</summary>
+<summary>Follow-up 2: Run on several servers</summary>
 
 The website now runs on several servers, so users get 10 requests on each of them. Count requests in the new file store.py, which all servers share.
 
@@ -52,7 +56,7 @@ For example:
 </details>
 
 <details>
-<summary>What an interviewer might ask you afterwards</summary>
+<summary>Questions an interviewer might ask</summary>
 
 - Two servers see the same user at the same moment. Show me why your limit still holds.
 - The shared store goes down. Do you let people in or keep them out, and why?
@@ -60,6 +64,8 @@ For example:
 
 </details>
 
+## Files
+
 [Starting code](1) · [Hidden tests](hidden_tests.py) · [Solution](solution)
 
-Is something wrong or unfair here? [Tell us.](https://github.com/scottgriffinm/agentic-75/issues/new/choose)
+Found a mistake or have a better idea? [Let us know](https://github.com/scottgriffinm/agentic-75/issues/new/choose).

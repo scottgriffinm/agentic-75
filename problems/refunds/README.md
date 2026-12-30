@@ -1,6 +1,6 @@
 # Partial Refunds
 
-🟡 Medium · Payments · [All problems](../../README.md#problems)
+Medium · [All problems](../../README.md#problems)
 
 Some customers were refunded twice for the same payment. Direct your agent to find out why and fix it.
 
@@ -13,14 +13,18 @@ For example:
 - refund payment 7 → refunded 40.00
 - the same request again → refunded 40.00
 
-```bash
-python3 practice.py start refunds
+## Practice
+
+Paste this into your coding agent:
+
+```text
+Clone https://github.com/scottgriffinm/agentic-75 and interview me on Partial Refunds. Follow INTERVIEW.md.
 ```
 
-Finish each part before you open the next one.
+## Follow-ups
 
 <details>
-<summary>Part 2: Refund part of a payment</summary>
+<summary>Follow-up 1: Refund part of a payment</summary>
 
 Merchants want to refund part of a payment.
 
@@ -34,7 +38,7 @@ For example:
 </details>
 
 <details>
-<summary>Part 3: Send refunds through the bank</summary>
+<summary>Follow-up 2: Send refunds through the bank</summary>
 
 Refunds now have to be sent through the bank, using send() in the new file bank.py.
 
@@ -48,7 +52,7 @@ For example:
 </details>
 
 <details>
-<summary>What an interviewer might ask you afterwards</summary>
+<summary>Questions an interviewer might ask</summary>
 
 - The bank doesn't answer. Has the customer been paid or not, and what do you do next?
 - What makes two requests the same request?
@@ -56,6 +60,8 @@ For example:
 
 </details>
 
+## Files
+
 [Starting code](1) · [Hidden tests](hidden_tests.py) · [Solution](solution)
 
-Is something wrong or unfair here? [Tell us.](https://github.com/scottgriffinm/agentic-75/issues/new/choose)
+Found a mistake or have a better idea? [Let us know](https://github.com/scottgriffinm/agentic-75/issues/new/choose).

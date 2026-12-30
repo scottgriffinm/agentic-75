@@ -1,6 +1,6 @@
 # Maze Solver
 
-🟢 Easy · Graph search · [All problems](../../README.md#problems)
+Easy · [All problems](../../README.md#problems)
 
 A robot gets out of every maze, but it often takes the long way. Direct your agent to find out why and fix it.
 
@@ -13,14 +13,18 @@ For example:
 - E is three squares to the right of S → RRR
 - a wall all around S → None
 
-```bash
-python3 practice.py start maze
+## Practice
+
+Paste this into your coding agent:
+
+```text
+Clone https://github.com/scottgriffinm/agentic-75 and interview me on Maze Solver. Follow INTERVIEW.md.
 ```
 
-Finish each part before you open the next one.
+## Follow-ups
 
 <details>
-<summary>Part 2: Drive around the mud</summary>
+<summary>Follow-up 1: Drive around the mud</summary>
 
 Some squares are now muddy, and they are marked with ~ in the maze.
 
@@ -34,7 +38,7 @@ For example:
 </details>
 
 <details>
-<summary>Part 3: Watch the battery</summary>
+<summary>Follow-up 2: Watch the battery</summary>
 
 The robot now stops when its battery is empty. Add a second argument, so that solve(maze, battery) gets the number of seconds a full battery lasts.
 
@@ -50,7 +54,7 @@ For example:
 </details>
 
 <details>
-<summary>What an interviewer might ask you afterwards</summary>
+<summary>Questions an interviewer might ask</summary>
 
 - How do you know the way it finds is the quickest, and not just a quick one?
 - Why is remembering which squares you've visited not enough once there's a battery?
@@ -58,6 +62,8 @@ For example:
 
 </details>
 
+## Files
+
 [Starting code](1) · [Hidden tests](hidden_tests.py) · [Solution](solution)
 
-Is something wrong or unfair here? [Tell us.](https://github.com/scottgriffinm/agentic-75/issues/new/choose)
+Found a mistake or have a better idea? [Let us know](https://github.com/scottgriffinm/agentic-75/issues/new/choose).

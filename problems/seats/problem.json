@@ -1,7 +1,6 @@
 {
   "title": "Seat Booking",
   "about": "A cinema sold the same seat to two people.",
-  "topic": "Concurrency",
   "level": "Hard",
   "minutes": 15,
   "parts": [

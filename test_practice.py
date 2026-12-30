@@ -89,14 +89,29 @@ class Practice(unittest.TestCase):
         self.assertLess(readme.index("## Problems"), readme.index("## How to practice"))
         for name in practice.names():
             problem = practice.load(name)
-            row = f"| {practice.LEVELS[problem['level']]} {problem['level']} | [{problem['title']}](problems/{name}) | {problem['topic']} |"
+            row = f"| [{problem['title']}](problems/{name}) | {problem['level']} |"
             self.assertIn(row, readme)
 
     def test_links_inside_the_repo_work(self):
         for page in practice.ROOT.rglob("*.md"):
-            for link in re.findall(r"\]\((?!https?:|#|\.\./\.\./issues)([^)#]+)", page.read_text(encoding="utf-8")):
+            text = page.read_text(encoding="utf-8")
+            for link in re.findall(r"\]\((?!https?:|#)([^)#]+)", text) + re.findall(r'(?:src|srcset)="(?!https?:)([^"]+)"', text):
                 with self.subTest(page=page.name, link=link):
                     self.assertTrue((page.parent / link).exists())
+
+    def test_the_interviewer_knows_what_to_do(self):
+        guide = (practice.ROOT / "INTERVIEW.md").read_text(encoding="utf-8")
+        for command in ("practice.py start", "practice.py check"):
+            self.assertIn(command, guide)
+        self.assertIn("INTERVIEW.md", (practice.ROOT / "README.md").read_text(encoding="utf-8"))
+        for name in practice.names():
+            self.assertIn(practice.prompt(name), practice.page(name))
+
+    def test_more_work_is_called_a_follow_up(self):
+        for name, (_, _, task) in self.runs.items():
+            with self.subTest(name):
+                self.assertIn("## Follow-up 1", task)
+                self.assertNotIn("## Part", task)
 
     def test_the_license_is_there(self):
         self.assertIn("MIT License", (practice.ROOT / "LICENSE").read_text(encoding="utf-8"))

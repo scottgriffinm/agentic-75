@@ -13,7 +13,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 PROBLEMS = ROOT / "problems"
-LEVELS = {"Easy": "🟢", "Medium": "🟡", "Hard": "🔴"}
 DESKS = ROOT.parent / "agentic-75-practice"
 
 
@@ -41,12 +40,20 @@ def describe(stage):
 
 
 def heading(number, stage):
-    return f"Part {number}" + (f": {stage['title']}" if stage.get("title") else "")
+    return f"Follow-up {number}" + (f": {stage['title']}" if stage.get("title") else "")
+
+
+def prompt(name):
+    return (
+        f"Clone https://github.com/scottgriffinm/agentic-75 and interview me on {load(name)['title']}. "
+        "Follow INTERVIEW.md."
+    )
 
 
 def task(problem, part):
-    lines = [f"# {problem['title']}"]
-    for number, stage in enumerate(problem["parts"][:part], 1):
+    first, *later = problem["parts"][:part]
+    lines = [f"# {problem['title']}", ""] + describe(first)
+    for number, stage in enumerate(later, 1):
         lines += ["", f"## {heading(number, stage)}", ""] + describe(stage)
     return "\n".join(lines) + "\n"
 
@@ -54,21 +61,21 @@ def task(problem, part):
 def page(name):
     problem = load(name)
     first, *later = problem["parts"]
-    lines = [f"# {problem['title']}", "", f"{LEVELS[problem['level']]} {problem['level']} · {problem['topic']} · [All problems](../../README.md#problems)", ""]
-    lines += describe(first) + ["", "```bash", f"python3 practice.py start {name}", "```", ""]
-    lines += ["Finish each part before you open the next one.", ""]
-    for number, stage in enumerate(later, 2):
+    lines = [f"# {problem['title']}", "", f"{problem['level']} · [All problems](../../README.md#problems)", ""]
+    lines += describe(first) + ["", "## Practice", "", "Paste this into your coding agent:", ""]
+    lines += ["```text", prompt(name), "```", "", "## Follow-ups", ""]
+    for number, stage in enumerate(later, 1):
         lines += ["<details>", f"<summary>{heading(number, stage)}</summary>", ""] + describe(stage) + ["", "</details>", ""]
-    lines += ["<details>", "<summary>What an interviewer might ask you afterwards</summary>", ""]
+    lines += ["<details>", "<summary>Questions an interviewer might ask</summary>", ""]
     lines += [f"- {question}" for question in problem["questions"]] + ["", "</details>", ""]
-    lines += ["[Starting code](1) · [Hidden tests](hidden_tests.py) · [Solution](solution)", ""]
-    lines += ["Is something wrong or unfair here? [Tell us.](https://github.com/scottgriffinm/agentic-75/issues/new/choose)"]
+    lines += ["## Files", "", "[Starting code](1) · [Hidden tests](hidden_tests.py) · [Solution](solution)", ""]
+    lines += ["Found a mistake or have a better idea? [Let us know](https://github.com/scottgriffinm/agentic-75/issues/new/choose)."]
     return "\n".join(lines) + "\n"
 
 
 def finished(name):
     questions = "\n".join(f"- {question}" for question in load(name)["questions"])
-    return f"The tests pass. Now answer these out loud, without your agent:\n{questions}"
+    return f"All tests pass. Now answer these without your agent:\n{questions}"
 
 
 def open_part(name, desk, part):
@@ -116,7 +123,7 @@ def main(args):
             ok = [r["ok"] for r in results if r["group"] == group]
             print(f"{group}: {sum(ok)} of {len(ok)}")
         if current(desk) > part:
-            print(f"Part {part} is done. Part {part + 1} is in TASK.md")
+            print(f"All tests pass. Follow-up {part} is now in TASK.md")
         elif all(r["ok"] for r in results):
             print(finished(args[1]))
         else:

@@ -1,6 +1,6 @@
 # Job Scheduler
 
-🔴 Hard · Scheduling · [All problems](../../README.md#problems)
+Hard · [All problems](../../README.md#problems)
 
 Every night a company runs a list of jobs, and some of them start before the jobs they need. Direct your agent to find out why and fix it.
 
@@ -13,14 +13,18 @@ For example:
 - report after clean, clean after load, load → load, clean, report
 - a after b, b after a → JobError
 
-```bash
-python3 practice.py start jobs
+## Practice
+
+Paste this into your coding agent:
+
+```text
+Clone https://github.com/scottgriffinm/agentic-75 and interview me on Job Scheduler. Follow INTERVIEW.md.
 ```
 
-Finish each part before you open the next one.
+## Follow-ups
 
 <details>
-<summary>Part 2: Carry on when a job fails</summary>
+<summary>Follow-up 1: Carry on when a job fails</summary>
 
 Now the scheduler has to run the jobs too. Add run(jobs), which calls worker.run(name) from the new file worker.py for each job. Return what happened to every job, such as {"load": "done"}.
 
@@ -35,7 +39,7 @@ For example:
 </details>
 
 <details>
-<summary>Part 3: Survive a restart</summary>
+<summary>Follow-up 2: Survive a restart</summary>
 
 The computer sometimes restarts in the middle of the night and forgets everything except what is in the new file journal.py. Change run to run(jobs, night), and call it again after a restart to finish the night.
 
@@ -51,7 +55,7 @@ For example:
 </details>
 
 <details>
-<summary>What an interviewer might ask you afterwards</summary>
+<summary>Questions an interviewer might ask</summary>
 
 - The computer restarts right after a job finishes, but before you write it down. What happens?
 - Why is it dangerous to run a job again when you don't know whether it finished?
@@ -59,6 +63,8 @@ For example:
 
 </details>
 
+## Files
+
 [Starting code](1) · [Hidden tests](hidden_tests.py) · [Solution](solution)
 
-Is something wrong or unfair here? [Tell us.](https://github.com/scottgriffinm/agentic-75/issues/new/choose)
+Found a mistake or have a better idea? [Let us know](https://github.com/scottgriffinm/agentic-75/issues/new/choose).
