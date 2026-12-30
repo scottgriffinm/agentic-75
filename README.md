@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/interview-dark.svg">
-  <img src="images/interview-light.svg" alt="How an agentic interview works: the interviewer gives you a problem, you tell your AI agent what to do, and your AI agent writes the code. The interviewer reviews the code, asks you about it, and gives you the next problem.">
+  <img src="images/interview-light.svg" alt="How an agentic interview works: the interviewer gives you a problem and you tell your AI agent what to do. Your AI agent works in the environment, which holds the project's code and tests. The interviewer reviews the code, asks you about it, and gives you the next problem.">
 </picture>
 
 Like the [Blind 75](https://www.teamblind.com/post/New-Year-Gift---Curated-List-of-Top-75-LeetCode-Questions-to-Save-Your-Time-OaM1orEU), but for interviews where you use an AI agent. There are 10 problems so far, and we'd love [your ideas](#contributing) for the rest.
@@ -45,6 +45,8 @@ Follow INTERVIEW.md.
 ```
 
 Your agent becomes the interviewer. It sets up the first problem on your computer, answers your questions, reviews your code and tells you what to improve. Then it moves on to the next problem. You solve the problem with a second agent in another window.
+
+Each problem comes with its own environment: a small project with code and a few tests. The interviewer has more tests, and runs them when you say you're done.
 
 To practice just one problem, use the prompt on that problem's page. The code you start from is in Python.
 
