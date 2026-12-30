@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/interview-dark.svg">
-  <img src="images/interview-light.svg" alt="How an agentic interview works: the interviewer gives you a task and follow-ups, you direct your AI agent, and you check and explain the result">
+  <img src="images/interview-light.svg" alt="How an agentic interview works: the interviewer gives you a task and follow-ups, you direct your AI agent, and the agent changes the code. You test the code, then the interviewer reviews it.">
 </picture>
 
 Like the [Blind 75](https://www.teamblind.com/post/New-Year-Gift---Curated-List-of-Top-75-LeetCode-Questions-to-Save-Your-Time-OaM1orEU), but for interviews where you use an AI agent. There are 10 problems so far, and we'd love [your ideas](#contributing) for the rest.
