@@ -39,7 +39,9 @@ Like the [Blind 75](https://www.teamblind.com/post/New-Year-Gift---Curated-List-
 Paste this into Claude Code, Codex, Cursor or any other coding agent:
 
 ```text
-Clone https://github.com/scottgriffinm/agentic-75 and interview me on Cache. Follow INTERVIEW.md.
+Clone https://github.com/scottgriffinm/agentic-75
+and interview me on Cache.
+Follow INTERVIEW.md.
 ```
 
 Your agent becomes the interviewer. It sets up the problem, answers your questions, gives you follow-ups and tells you how you did. You solve the problem with a second agent in another window.

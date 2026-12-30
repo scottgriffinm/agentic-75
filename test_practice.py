@@ -107,6 +107,11 @@ class Practice(unittest.TestCase):
         for name in practice.names():
             self.assertIn(practice.prompt(name), practice.page(name))
 
+    def test_the_prompt_fits_on_the_page(self):
+        for name in practice.names():
+            self.assertLess(max(map(len, practice.prompt(name).splitlines())), 60)
+        self.assertIn(practice.prompt("cache"), (practice.ROOT / "README.md").read_text(encoding="utf-8"))
+
     def test_more_work_is_called_a_follow_up(self):
         for name, (_, _, task) in self.runs.items():
             with self.subTest(name):

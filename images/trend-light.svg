@@ -3,11 +3,9 @@
 <line x1="60" x2="800" y1="174.0" y2="174.0" stroke="#d1d9e0"/><text x="46" y="179.0" text-anchor="end" font-size="14" fill="#59636e">10</text>
 <line x1="60" x2="800" y1="98.0" y2="98.0" stroke="#d1d9e0"/><text x="46" y="103.0" text-anchor="end" font-size="14" fill="#59636e">20</text>
 <polygon points="60.0,250.0 60.0,234.8 99.5,219.6 139.0,219.6 178.5,219.6 218.0,204.4 257.5,189.2 297.0,189.2 336.5,166.4 376.0,158.8 415.5,151.2 455.0,136.0 494.5,128.4 534.0,113.2 573.5,90.4 613.0,75.2 652.5,75.2 692.0,67.6 731.5,67.6 771.0,67.6 771.0,250.0" fill="#257de0" opacity=".1"/><polyline points="60.0,234.8 99.5,219.6 139.0,219.6 178.5,219.6 218.0,204.4 257.5,189.2 297.0,189.2 336.5,166.4 376.0,158.8 415.5,151.2 455.0,136.0 494.5,128.4 534.0,113.2 573.5,90.4 613.0,75.2 652.5,75.2 692.0,67.6 731.5,67.6 771.0,67.6" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="60.0" cy="234.8" r="5" fill="#257de0"/>
 <circle cx="99.5" cy="219.6" r="5" fill="#257de0"/><text x="95.5" y="206.6" text-anchor="start" font-size="14" fill="#191919">Meta</text>
 <circle cx="336.5" cy="166.4" r="5" fill="#257de0"/><text x="332.5" y="153.4" text-anchor="end" font-size="14" fill="#191919">Anthropic</text>
 <circle cx="494.5" cy="128.4" r="5" fill="#257de0"/><text x="490.5" y="115.4" text-anchor="end" font-size="14" fill="#191919">Google</text>
-<circle cx="534.0" cy="113.2" r="5" fill="#257de0"/>
 <circle cx="613.0" cy="75.2" r="5" fill="#257de0"/><text x="609.0" y="62.2" text-anchor="end" font-size="14" fill="#191919">OpenAI</text>
 <circle cx="771.0" cy="67.6" r="5" fill="#257de0"/><text x="771.0" y="53.6" text-anchor="middle" font-size="20" font-weight="600" fill="#191919">24</text>
 <text x="60.0" y="276" text-anchor="start" font-size="14" fill="#59636e">Jun 2025</text>

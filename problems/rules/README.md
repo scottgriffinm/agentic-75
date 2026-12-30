@@ -19,7 +19,9 @@ For example:
 Paste this into your coding agent:
 
 ```text
-Clone https://github.com/scottgriffinm/agentic-75 and interview me on Transaction Rules. Follow INTERVIEW.md.
+Clone https://github.com/scottgriffinm/agentic-75
+and interview me on Transaction Rules.
+Follow INTERVIEW.md.
 ```
 
 ## Follow-ups

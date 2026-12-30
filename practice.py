@@ -45,7 +45,8 @@ def heading(number, stage):
 
 def prompt(name):
     return (
-        f"Clone https://github.com/scottgriffinm/agentic-75 and interview me on {load(name)['title']}. "
+        "Clone https://github.com/scottgriffinm/agentic-75\n"
+        f"and interview me on {load(name)['title']}.\n"
         "Follow INTERVIEW.md."
     )
 
