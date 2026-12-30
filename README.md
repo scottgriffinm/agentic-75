@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/interview-dark.svg">
-  <img src="images/interview-light.svg" alt="How an agentic interview works: the interviewer gives you a task and follow-ups, you direct your AI agent, and the agent changes the code. You test the code, then the interviewer reviews it.">
+  <img src="images/interview-light.svg" alt="How an agentic interview works: the interviewer gives you a problem, you tell your AI agent what to do, your AI agent writes the code, and the interviewer reviews the code and asks you about it. Then you get a follow-up problem.">
 </picture>
 
 Like the [Blind 75](https://www.teamblind.com/post/New-Year-Gift---Curated-List-of-Top-75-LeetCode-Questions-to-Save-Your-Time-OaM1orEU), but for interviews where you use an AI agent. There are 10 problems so far, and we'd love [your ideas](#contributing) for the rest.
@@ -13,10 +13,10 @@ Like the [Blind 75](https://www.teamblind.com/post/New-Year-Gift---Curated-List-
 
 - [Problems](#problems)
 - [How to practice](#how-to-practice)
-- [Interview formats](#interview-formats)
+- [How companies run agentic interviews](#how-companies-run-agentic-interviews)
 - [Skills companies look for](#skills-companies-look-for)
-- [Trend](#trend)
-- [Related](#related)
+- [How many companies allow AI](#how-many-companies-allow-ai)
+- [Related repos](#related-repos)
 - [Contributing](#contributing)
 
 ## Problems
@@ -44,13 +44,13 @@ and interview me on Cache.
 Follow INTERVIEW.md.
 ```
 
-Your agent becomes the interviewer. It sets up the problem, answers your questions, gives you follow-ups and tells you how you did. You solve the problem with a second agent in another window.
+Your agent becomes the interviewer. It sets up the problem on your computer, answers your questions, gives you follow-up problems and scores you at the end. You solve the problem with a second agent in another window.
 
-You can use any problem from the list. The starting code is in Python.
+To practice a different problem, replace "Cache" with its name. The code you start from is in Python.
 
-## Interview formats
+## How companies run agentic interviews
 
-How companies describe their own agentic interviews:
+Each link goes to the company's own post about its interviews.
 
 | Company | Interview format | Published |
 | :--- | :--- | :--- |
@@ -75,34 +75,36 @@ Is your company missing? [Add it here](https://github.com/scottgriffinm/agentic-
 | Explaining the code and the decisions behind it | [Canva](https://www.canva.dev/blog/engineering/ai-interview-success/), [Cerebras](https://www.cerebras.ai/blog/hiring-engineers-for-an-ai-native-world), [Sierra](https://sierra.ai/blog/the-ai-native-interview), [Applied Intuition](https://www.appliedintuition.com/engineering-blog/hiring-engineers-age-of-agents), [CoderPad](https://coderpad.io/blog/interviewing/5-skills-of-the-future-developer-a-framework-for-evaluating-ai-fluency/) |
 | Choosing what to build and what to leave out | [Canva](https://www.canva.dev/blog/engineering/ai-interview-success/), [Cerebras](https://www.cerebras.ai/blog/hiring-engineers-for-an-ai-native-world), [Omnea](https://www.omnea.co/blog/how-we-redesigned-our-technical-coding-interview-for-the-ai-era), [Sierra](https://sierra.ai/blog/the-ai-native-interview) |
 
-## Trend
+## How many companies allow AI
 
-Companies known to have a coding round where you can use AI:
+Number of companies known to let you use AI in a coding interview:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/trend-dark.svg">
   <img src="images/trend-light.svg" alt="Companies with an AI coding round grew from 2 in June 2025 to 24 in December 2026">
 </picture>
 
-Source: [Nyrion](https://nyrion.ai/research/ai-coding-interviews-2026), which sells interview practice. In [CoderPad's 2026 survey](https://coderpad.io/survey-reports/coderpad-state-of-tech-hiring-2026/), 46% of hiring teams allowed AI in interviews and 34% didn't.
+The numbers come from [Nyrion](https://nyrion.ai/research/ai-coding-interviews-2026), which sells interview practice. In [CoderPad's 2026 survey](https://coderpad.io/survey-reports/coderpad-state-of-tech-hiring-2026/), 46% of hiring teams allowed AI in interviews and 34% didn't.
 
-## Related
+## Related repos
+
+More places to practice coding interviews where you can use AI:
 
 - [AI Coding Interview Practice](https://github.com/azizu06/ai-coding-interview-practice): ten timed problems, and a prompt that turns your agent into the interviewer
-- [AI-Round](https://github.com/harshvani01/AI-round): fifteen exercises, including reviewing an agent's pull requests
-- [AI-Assisted OA Practice](https://github.com/Anirudhpahwa/ai-assisted-oa-practice): ten small apps to debug
-- [AI-Enabled Coding Interviews](https://github.com/xirothedev/ai-coding-interviews): thirty cases built on real open source projects
-- [ai-round](https://github.com/ozr0013/ai-round): timed rounds in codebases you've never seen
-- [interviewbench](https://github.com/Samiur-UTI/interviewbench): tasks in three stages, with a rubric and a grader
-- [Interviewly](https://github.com/yashvikram30/interviewly): broken programs to fix in your browser
+- [AI-Round](https://github.com/harshvani01/AI-round): fifteen exercises, including reviewing pull requests written by an AI agent
+- [AI-Assisted OA Practice](https://github.com/Anirudhpahwa/ai-assisted-oa-practice): ten small apps with bugs to fix
+- [AI-Enabled Coding Interviews](https://github.com/xirothedev/ai-coding-interviews): thirty practice problems based on real open source projects
+- [ai-round](https://github.com/ozr0013/ai-round): timed practice interviews on code you haven't seen before
+- [interviewbench](https://github.com/Samiur-UTI/interviewbench): practice problems with hidden tests and automatic scoring
+- [Interviewly](https://github.com/yashvikram30/interviewly): broken Python programs to fix in your browser
 - [AI-assisted coding interview practice](https://github.com/502john/ai-interview): mock interviews run by Claude Code
-- [CodeSpar](https://github.com/simon-hv/CodeSpar): makes a practice round from a job offer
-- [AI-Assisted Software Engineering Interview Practice](https://github.com/ehuerta6/bloomberg-interview-practice): reviews, bug reports and system design
+- [CodeSpar](https://github.com/simon-hv/CodeSpar): creates a practice interview from a job posting
+- [AI-Assisted Software Engineering Interview Practice](https://github.com/ehuerta6/bloomberg-interview-practice): practice with code reviews, bug reports and system design
 - [AI-Assisted Coding Interview Practice](https://github.com/Andy2887/ai-assisted-interview-practice): five web apps to fix or extend
 - [AI-Assisted Coding Interview Mocks](https://github.com/Kadivendi/ai-coding-interview-mocks): three Java codebases to read and fix
-- [Agentic Katas](https://github.com/vanonselenp/agentic-katas): bigger projects to build with an agent
-- [Arboretum](https://github.com/IVIR3zaM/Arboretum): bugs the tests can't see
-- [Vibe Coding Interview Notes](https://github.com/SihaoLiu/vibe-agentic-interview-notes): questions to talk through
+- [Agentic Katas](https://github.com/vanonselenp/agentic-katas): larger projects to build with an AI agent
+- [Arboretum](https://github.com/IVIR3zaM/Arboretum): creates coding exercises with hidden bugs
+- [Vibe Coding Interview Notes](https://github.com/SihaoLiu/vibe-agentic-interview-notes): one engineer's ideas for interview questions
 
 ## Contributing
 

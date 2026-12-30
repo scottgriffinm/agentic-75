@@ -63,14 +63,14 @@ def page(name):
     problem = load(name)
     first, *later = problem["parts"]
     lines = [f"# {problem['title']}", "", f"{problem['level']} · [All problems](../../README.md#problems)", ""]
-    lines += describe(first) + ["", "## Practice", "", "Paste this into your coding agent:", ""]
+    lines += describe(first) + ["", "## Practice", "", "Paste this into your coding agent, and it will interview you on this problem:", ""]
     lines += ["```text", prompt(name), "```", "", "## Follow-ups", ""]
     for number, stage in enumerate(later, 1):
         lines += ["<details>", f"<summary>{heading(number, stage)}</summary>", ""] + describe(stage) + ["", "</details>", ""]
     lines += ["<details>", "<summary>Questions an interviewer might ask</summary>", ""]
     lines += [f"- {question}" for question in problem["questions"]] + ["", "</details>", ""]
-    lines += ["## Files", "", "[Starting code](1) · [Hidden tests](hidden_tests.py) · [Solution](solution)", ""]
-    lines += ["Found a mistake or have a better idea? [Let us know](https://github.com/scottgriffinm/agentic-75/issues/new/choose)."]
+    lines += ["## Files", "", "[Code you start from](1) · [Hidden tests](hidden_tests.py) · [Solution](solution)", ""]
+    lines += ["Found a mistake in this problem, or have an idea to improve it? [Let us know](https://github.com/scottgriffinm/agentic-75/issues/new/choose)."]
     return "\n".join(lines) + "\n"
 
 

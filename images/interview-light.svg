@@ -1,21 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 270" role="img" aria-label="How an agentic interview works: the interviewer gives you a task and follow-ups, you direct your AI agent, and the agent changes the code. You test the code, then the interviewer reviews it." font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 200" role="img" aria-label="How an agentic interview works: the interviewer gives you a problem, you tell your AI agent what to do, your AI agent writes the code, and the interviewer reviews the code and asks you about it. Then you get a follow-up problem." font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#59636e"/></marker></defs>
-<rect x="10" y="30" width="190" height="80" rx="12" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/><text x="105.0" y="77.0" text-anchor="middle" font-size="19" font-weight="600" fill="#191919">Interviewer</text>
-<rect x="325" y="30" width="190" height="80" rx="12" fill="#ddf0ff" stroke="#257de0" stroke-width="1.5"/><text x="420.0" y="77.0" text-anchor="middle" font-size="19" font-weight="600" fill="#191919">You</text>
-<rect x="640" y="30" width="190" height="80" rx="12" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/><text x="735.0" y="77.0" text-anchor="middle" font-size="19" font-weight="600" fill="#191919">Your AI agent</text>
-<rect x="10" y="190" width="820" height="60" rx="12" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/><text x="420.0" y="227.0" text-anchor="middle" font-size="19" font-weight="600" fill="#191919">Code</text>
-<line x1="202" y1="54" x2="322" y2="54" stroke="#59636e" stroke-width="1.5" marker-end="url(#a)"/>
-<text x="262" y="44" text-anchor="middle" font-size="14" fill="#59636e">Task, follow-ups</text>
-<line x1="322" y1="88" x2="202" y2="88" stroke="#59636e" stroke-width="1.5" marker-end="url(#a)"/>
-<text x="262" y="108" text-anchor="middle" font-size="14" fill="#59636e">Your answers</text>
-<line x1="517" y1="54" x2="637" y2="54" stroke="#59636e" stroke-width="1.5" marker-end="url(#a)"/>
-<text x="577" y="44" text-anchor="middle" font-size="14" fill="#59636e">Directions</text>
-<line x1="637" y1="88" x2="517" y2="88" stroke="#59636e" stroke-width="1.5" marker-end="url(#a)"/>
-<text x="577" y="108" text-anchor="middle" font-size="14" fill="#59636e">Results</text>
-<line x1="105" y1="112" x2="105" y2="187" stroke="#59636e" stroke-width="1.5" marker-end="url(#a)"/>
-<text x="117" y="155" text-anchor="start" font-size="14" fill="#59636e">Reviews and tests it</text>
-<line x1="420" y1="112" x2="420" y2="187" stroke="#59636e" stroke-width="1.5" marker-end="url(#a)"/>
-<text x="432" y="155" text-anchor="start" font-size="14" fill="#59636e">Check it</text>
-<line x1="735" y1="112" x2="735" y2="187" stroke="#59636e" stroke-width="1.5" marker-end="url(#a)"/>
-<text x="723" y="155" text-anchor="end" font-size="14" fill="#59636e">Writes it</text>
+<rect x="4" y="10" width="178" height="110" rx="12" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/><text x="93" y="46" text-anchor="middle" font-size="19" font-weight="600" fill="#191919">Interviewer</text>
+<text x="93" y="74" text-anchor="middle" font-size="16" fill="#191919">gives you</text>
+<text x="93" y="95" text-anchor="middle" font-size="16" fill="#191919">a problem</text>
+<line x1="185" y1="65" x2="219" y2="65" stroke="#59636e" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="222" y="10" width="178" height="110" rx="12" fill="#ddf0ff" stroke="#257de0" stroke-width="1.5"/><text x="311" y="46" text-anchor="middle" font-size="19" font-weight="600" fill="#191919">You</text>
+<text x="311" y="74" text-anchor="middle" font-size="16" fill="#191919">tell your AI agent</text>
+<text x="311" y="95" text-anchor="middle" font-size="16" fill="#191919">what to do</text>
+<line x1="403" y1="65" x2="437" y2="65" stroke="#59636e" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="440" y="10" width="178" height="110" rx="12" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/><text x="529" y="46" text-anchor="middle" font-size="19" font-weight="600" fill="#191919">Your AI agent</text>
+<text x="529" y="74" text-anchor="middle" font-size="16" fill="#191919">writes</text>
+<text x="529" y="95" text-anchor="middle" font-size="16" fill="#191919">the code</text>
+<line x1="621" y1="65" x2="655" y2="65" stroke="#59636e" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="658" y="10" width="178" height="110" rx="12" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/><text x="747" y="46" text-anchor="middle" font-size="19" font-weight="600" fill="#191919">Interviewer</text>
+<text x="747" y="74" text-anchor="middle" font-size="16" fill="#191919">reviews the code and</text>
+<text x="747" y="95" text-anchor="middle" font-size="16" fill="#191919">asks you about it</text>
+<path d="M747 122V150Q747 162 735 162H323Q311 162 311 150V124" fill="none" stroke="#59636e" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="529" y="186" text-anchor="middle" font-size="16" fill="#59636e">Then you get a follow-up problem</text>
 </svg>

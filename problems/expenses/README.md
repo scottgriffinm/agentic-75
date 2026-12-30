@@ -15,7 +15,7 @@ For example:
 
 ## Practice
 
-Paste this into your coding agent:
+Paste this into your coding agent, and it will interview you on this problem:
 
 ```text
 Clone https://github.com/scottgriffinm/agentic-75
@@ -67,6 +67,6 @@ For example:
 
 ## Files
 
-[Starting code](1) · [Hidden tests](hidden_tests.py) · [Solution](solution)
+[Code you start from](1) · [Hidden tests](hidden_tests.py) · [Solution](solution)
 
-Found a mistake or have a better idea? [Let us know](https://github.com/scottgriffinm/agentic-75/issues/new/choose).
+Found a mistake in this problem, or have an idea to improve it? [Let us know](https://github.com/scottgriffinm/agentic-75/issues/new/choose).
