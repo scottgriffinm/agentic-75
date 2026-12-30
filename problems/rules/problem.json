@@ -54,5 +54,10 @@
         }
       ]
     }
+  ],
+  "questions": [
+    "Payments arrive late and out of order. Which of your rules depends on the order?",
+    "An owner reports the card twice with different times. Walk me through what happens.",
+    "Your agent's tests pass. What do they not check?"
   ]
 }

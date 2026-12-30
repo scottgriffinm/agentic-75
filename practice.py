@@ -3,6 +3,7 @@
 python3 practice.py               see the problems
 python3 practice.py start cache   put a problem on your desk
 python3 practice.py check cache   run the hidden tests
+python3 practice.py pages         write the page of every problem
 """
 import json
 import shutil
@@ -32,14 +33,41 @@ def current(desk):
         raise SystemExit("Start this problem first.") from None
 
 
+def describe(stage):
+    lines = [stage["summary"], ""]
+    lines += [f"- {rule}" for rule in stage["requirements"]] + ["", "For example:", ""]
+    return lines + [f"- {e['request']} → {e['answer']}" for e in stage["examples"]]
+
+
+def heading(number, stage):
+    return f"Part {number}" + (f": {stage['title']}" if stage.get("title") else "")
+
+
 def task(problem, part):
     lines = [f"# {problem['title']}"]
     for number, stage in enumerate(problem["parts"][:part], 1):
-        title = stage.get("title")
-        lines += ["", f"## Part {number}" + (f": {title}" if title else ""), "", stage["summary"], ""]
-        lines += [f"- {rule}" for rule in stage["requirements"]] + ["", "For example:", ""]
-        lines += [f"- {e['request']} → {e['answer']}" for e in stage["examples"]]
+        lines += ["", f"## {heading(number, stage)}", ""] + describe(stage)
     return "\n".join(lines) + "\n"
+
+
+def page(name):
+    problem = load(name)
+    first, *later = problem["parts"]
+    lines = [f"# {problem['title']}", "", f"{problem['level']} · three parts · [all problems](../../README.md#the-list)", ""]
+    lines += describe(first) + ["", "```bash", f"python3 practice.py start {name}", "```", ""]
+    lines += ["In an interview, you'd only see each part after finishing the one before. Try it that way first.", ""]
+    for number, stage in enumerate(later, 2):
+        lines += ["<details>", f"<summary>{heading(number, stage)}</summary>", ""] + describe(stage) + ["", "</details>", ""]
+    lines += ["<details>", "<summary>What an interviewer might ask you afterwards</summary>", ""]
+    lines += [f"- {question}" for question in problem["questions"]] + ["", "</details>", ""]
+    lines += ["[Starting code](1) · [Hidden tests](hidden_tests.py) · [Solution](solution)", ""]
+    lines += ["Is something wrong or unfair here? [Tell us.](https://github.com/scottgriffinm/agentic-75/issues/new/choose)"]
+    return "\n".join(lines) + "\n"
+
+
+def finished(name):
+    questions = "\n".join(f"- {question}" for question in load(name)["questions"])
+    return f"The tests pass. Now answer these out loud, without your agent:\n{questions}"
 
 
 def open_part(name, desk, part):
@@ -89,9 +117,12 @@ def main(args):
         if current(desk) > part:
             print(f"Part {part} is done. Part {part + 1} is in TASK.md")
         elif all(r["ok"] for r in results):
-            print("You solved the whole problem.")
+            print(finished(args[1]))
         else:
             print("Not there yet.")
+    elif args == ["pages"]:
+        for name in names():
+            (PROBLEMS / name / "README.md").write_text(page(name), encoding="utf-8")
     else:
         raise SystemExit(__doc__)
 

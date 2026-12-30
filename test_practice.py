@@ -1,4 +1,4 @@
-import json
+import re
 import shutil
 import tempfile
 import time
@@ -63,11 +63,39 @@ class Practice(unittest.TestCase):
                 found = {p.name for p in desk.rglob("*")}
                 self.assertFalse(found & {"solution", "hidden_tests.py", "problem.json"})
 
-    def test_the_readme_counts_and_links_every_problem(self):
+    def test_every_problem_can_be_read_on_github(self):
+        for name in practice.names():
+            with self.subTest(name):
+                page = (practice.PROBLEMS / name / "README.md").read_text(encoding="utf-8")
+                self.assertEqual(page, practice.page(name), "Run python3 practice.py pages")
+
+    def test_every_problem_ends_with_questions(self):
+        for name in practice.names():
+            with self.subTest(name):
+                questions = practice.load(name)["questions"]
+                self.assertEqual(len(questions), 3)
+                self.assertTrue(all(q.endswith("?") or "." in q for q in questions))
+
+    def test_solving_a_problem_asks_you_about_it(self):
+        with tempfile.TemporaryDirectory() as home:
+            desk = Path(home) / "maze"
+            practice.start("maze", desk)
+            self.assertNotIn("Then answer these", (desk / "TASK.md").read_text(encoding="utf-8"))
+            self.assertIn(practice.load("maze")["questions"][0], practice.finished("maze"))
+
+    def test_the_readme_lists_every_problem_as_it_is(self):
         readme = (practice.ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn(f"**{len(practice.names())} of 75", readme)
         for name in practice.names():
-            self.assertIn(f"](problems/{name})", readme)
+            problem = practice.load(name)
+            row = f"| [{problem['title']}](problems/{name}) | {problem['about']} | {problem['level']} |"
+            self.assertIn(row, readme.replace("'", "’"))
+
+    def test_links_inside_the_repo_work(self):
+        for page in practice.ROOT.rglob("*.md"):
+            for link in re.findall(r"\]\((?!https?:|#|\.\./\.\./issues)([^)#]+)", page.read_text(encoding="utf-8")):
+                with self.subTest(page=page.name, link=link):
+                    self.assertTrue((page.parent / link).exists())
 
     def test_the_license_is_there(self):
         self.assertIn("MIT License", (practice.ROOT / "LICENSE").read_text(encoding="utf-8"))

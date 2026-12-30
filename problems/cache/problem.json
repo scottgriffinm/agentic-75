@@ -52,5 +52,10 @@
         }
       ]
     }
+  ],
+  "questions": [
+    "Two people look up the same city at the same moment. How many requests go out?",
+    "How did you check that a forecast really expires, without waiting an hour?",
+    "Your agent says part 3 is done. What would you try yourself before you believe it?"
   ]
 }

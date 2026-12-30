@@ -1,26 +1,49 @@
 # Agentic 75
 
-The Blind 75 for agentic engineering interviews: the best problems we can find, whoever wrote them.
+The Blind 75 for agentic engineering interviews: the best problems for interviews where you work with an AI agent, picked by the people who take them and give them.
 
-**10 of 75 chosen so far.** [Help pick the rest.](#help-make-the-75)
+I couldn't find one good list, just good problems scattered everywhere. So I'm collecting them here. I'm not the expert. I'm hoping you are.
 
-## Try one
+**10 of 75 so far.** [Add yours in a minute.](#help-pick-the-rest)
 
-You need Python 3 on a Mac or Linux, and any coding agent.
+[Why this exists](#why-this-exists) · [How companies run it](#how-companies-run-it) · [What they look for](#what-they-look-for) · [The list](#the-list) · [How to practice](#how-to-practice) · [More practice](#more-good-practice) · [Help](#help-pick-the-rest) · [Questions](#questions)
 
-```bash
-git clone https://github.com/scottgriffinm/agentic-75
-cd agentic-75
-python3 practice.py start cache
-```
+## Why this exists
 
-Open your agent in the new folder and give it `TASK.md`, or better, read it yourself first. When you think you're done:
+Coding interviews are changing, and nobody agrees on how. [CoderPad's 2026 survey](https://coderpad.io/survey-reports/coderpad-state-of-tech-hiring-2026/) asked recruiters and hiring leaders whether AI is allowed in their interviews and assessments:
 
-```bash
-python3 practice.py check cache
-```
+| Allowed with limits | Allowed broadly | Case by case | Not allowed |
+| --- | --- | --- | --- |
+| 29% | 17% | 20% | 34% |
 
-The hidden tests check things the task only hints at. Pass them and the next part opens. Each problem's folder has a solution to all three parts.
+[Nyrion](https://nyrion.ai/research/ai-coding-interviews-2026), which sells interview practice, counts 24 companies with an AI coding round, up from 2 in June 2025. I haven't found anyone who measures how many let you use a full agent.
+
+## How companies run it
+
+Only what companies have written themselves. Formats change, so ask your recruiter.
+
+| Company | What you do | Date |
+| --- | --- | --- |
+| [Omnea](https://www.omnea.co/blog/how-we-redesigned-our-technical-coding-interview-for-the-ai-era) | Start from a weak solution, find what's wrong with it and build something better for a real user | Nov 2026 |
+| [Jane Street](https://blog.janestreet.com/software-engineering-interviews-are-changing-a-little/) | Trying new campus rounds on design, checking code and using LLMs. Most rounds are still without AI | Nov 2026 |
+| [TechEmpower](https://www.techempower.com/blog/2026/09/11/hiring-in-the-age-of-agentic-ai/) | Explain old code, question an incomplete spec, get a codebase ready for agents and review an agent's work | Sep 2026 |
+| [Applied Intuition](https://www.appliedintuition.com/engineering-blog/hiring-engineers-age-of-agents) | Design a system in 45 minutes, build it in two hours with any AI model, then demo it. The phone screen is without AI | Jul 2026 |
+| [Cerebras](https://www.cerebras.ai/blog/hiring-engineers-for-an-ai-native-world) | Realistic tasks with several steps, such as exploring a small repo or extending a service. You're told in advance which rounds use AI | Jul 2026 |
+| [Sierra](https://sierra.ai/blog/the-ai-native-interview) | Plan a product with the interviewer, build it in two hours with your own tools, then walk through it | Apr 2026 |
+| [Anthropic](https://www.anthropic.com/engineering/AI-resistant-technical-evaluations) | A performance engineering take-home where AI is allowed. Other take-homes are without AI unless they say so | Jan 2026 |
+| [Canva](https://www.canva.dev/blog/engineering/yes-you-can-use-ai-in-our-interviews/) | Solve a big, vague, realistic problem with your own AI tools | Jun 2025 |
+
+Know another one? [Add it.](https://github.com/scottgriffinm/agentic-75/issues/new/choose)
+
+## What they look for
+
+The same things come up again and again in those posts:
+
+1. **You understand the problem first.** You ask about what's missing before you hand anything to the agent.
+2. **You split up the work.** The agent gets clear pieces, and the plan stays yours.
+3. **You check it.** You run it early, try the awkward cases and don't trust work because it looks finished.
+4. **You catch mistakes.** You notice when the agent is confidently wrong, and you push back.
+5. **You can explain it.** Every line you keep is yours, whoever typed it.
 
 ## The list
 
@@ -37,34 +60,70 @@ The hidden tests check things the task only hints at. Pass them and the next par
 | [Transaction Rules](problems/rules) | A bank lets stolen cards through. | Hard |
 | [Job Scheduler](problems/jobs) | Nightly jobs run in the wrong order. | Hard |
 
-## Where the rest could come from
+Each one starts with a bug, then adds a feature, then adds something that fights with what you built. They're written for this list and aren't any company's real questions.
 
-Other people have already made good practice. We're trying these, and the best problems will be linked in the list with credit to the people who made them.
+## How to practice
 
-- [AI Coding Interview Practice](https://github.com/azizu06/ai-coding-interview-practice): ten timed problems with planted bugs
+You can read every problem right here. To solve one, you need Python 3 on a Mac or Linux, and any coding agent.
+
+```bash
+git clone https://github.com/scottgriffinm/agentic-75
+cd agentic-75
+python3 practice.py start cache
+```
+
+Open your agent in the new folder. Read `TASK.md` yourself before you ask for anything. When you think you're done:
+
+```bash
+python3 practice.py check cache
+```
+
+The hidden tests check things the task only hints at. Pass them and the next part opens.
+
+**Passing isn't the goal.** A strong agent can pass many of these from the task alone. An interviewer is watching you, so practice that part: say what you expect before the agent answers, find what it missed, and answer the questions at the end out loud, without it.
+
+## More good practice
+
+Other people got here first and made good things. The best problems from these can join the list, linked and credited to the people who made them.
+
+- [AI Coding Interview Practice](https://github.com/azizu06/ai-coding-interview-practice): ten timed problems, and a prompt that turns your agent into the interviewer
 - [AI-Round](https://github.com/harshvani01/AI-round): fifteen exercises, including reviewing an agent's pull requests
 - [AI-Assisted OA Practice](https://github.com/Anirudhpahwa/ai-assisted-oa-practice): ten small apps to debug
 - [AI-Enabled Coding Interviews](https://github.com/xirothedev/ai-coding-interviews): thirty cases built on real open source projects
+- [ai-round](https://github.com/ozr0013/ai-round): timed rounds in codebases you've never seen
+- [interviewbench](https://github.com/Samiur-UTI/interviewbench): tasks in three stages, with a rubric and a grader
 - [Interviewly](https://github.com/yashvikram30/interviewly): broken programs to fix in your browser
+- [AI-assisted coding interview practice](https://github.com/502john/ai-interview): mock interviews run by Claude Code
+- [CodeSpar](https://github.com/simon-hv/CodeSpar): makes a practice round from a job offer
 - [AI-Assisted Software Engineering Interview Practice](https://github.com/ehuerta6/bloomberg-interview-practice): reviews, bug reports and system design
 - [AI-Assisted Coding Interview Practice](https://github.com/Andy2887/ai-assisted-interview-practice): five web apps to fix or extend
+- [AI-Assisted Coding Interview Mocks](https://github.com/Kadivendi/ai-coding-interview-mocks): three Java codebases to read and fix
 - [Agentic Katas](https://github.com/vanonselenp/agentic-katas): bigger projects to build with an agent
 - [Arboretum](https://github.com/IVIR3zaM/Arboretum): bugs the tests can't see
 - [Vibe Coding Interview Notes](https://github.com/SihaoLiu/vibe-agentic-interview-notes): questions to talk through
 
-## Help make the 75
+## Help pick the rest
 
-[Open an issue](../../issues/new/choose) with a problem, half an idea, or a time an agent got something wrong and you caught it. A few sentences is enough. Tell us if a problem here is bad, too.
+You don't need to write any code. Each of these takes about a minute:
 
-A good problem:
+- **[Suggest a problem](https://github.com/scottgriffinm/agentic-75/issues/new?template=idea.yml).** Half an idea is fine. So is a link, or a time an agent got something wrong and you caught it.
+- **[Add a company](https://github.com/scottgriffinm/agentic-75/issues/new?template=company.yml).** Link to where they describe their interview.
+- **[Say what's wrong](https://github.com/scottgriffinm/agentic-75/issues/new).** A problem that's unfair, boring or too easy shouldn't be in the 75.
 
-- looks like real work
-- can't be solved by pasting it into an agent
-- has an answer that tests or a careful person can check
-- isn't a company's private interview question
+A problem belongs on the list when it looks like real work, takes judgment as well as code, and can be checked. We never use a company's private questions.
 
-Everyone whose idea is used gets credited.
+Everyone whose idea is used is credited. To write a problem yourself, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Questions
+
+**Who decides what's in the 75?** I do for now, in the open, and anyone can argue with it in the issues. I'd like that to become a group of people who run these interviews.
+
+**Is this official?** No. No company here has endorsed it.
+
+**What's in it for you?** I'm also making a paid practice app that uses these problems. The list stays free either way.
+
+**Can I use these to interview people?** Yes. The solutions are public, so change them first.
 
 ## License
 
-[MIT](LICENSE), and so is anything you contribute. Anyone can use these problems, including in things they sell. I'm making a paid practice app that uses them.
+[MIT](LICENSE), and so is anything you contribute. Anyone can use it, including in things they sell.

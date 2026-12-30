@@ -60,5 +60,10 @@
         }
       ]
     }
+  ],
+  "questions": [
+    "Two servers see the same user at the same moment. Show me why your limit still holds.",
+    "The shared store goes down. Do you let people in or keep them out, and why?",
+    "What did your first instruction to the agent leave out?"
   ]
 }

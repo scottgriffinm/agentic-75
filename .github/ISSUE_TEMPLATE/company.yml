@@ -1,0 +1,14 @@
+name: Add a company
+description: Tell us how a company runs its agentic interviews
+title: "Company: "
+body:
+  - type: input
+    attributes:
+      label: Link
+      description: A page where the company describes it. We only list what companies say themselves.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What do you do in the interview?
+      description: Only what's public, please. Nothing you agreed to keep private.

@@ -60,5 +60,10 @@
         }
       ]
     }
+  ],
+  "questions": [
+    "Someone hides their friend list. How could a suggestion still give it away?",
+    "What gets slow when a user has ten thousand friends?",
+    "Which of these rules did your agent miss or read differently from you?"
   ]
 }

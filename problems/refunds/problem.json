@@ -50,5 +50,10 @@
         }
       ]
     }
+  ],
+  "questions": [
+    "The bank doesn't answer. Has the customer been paid or not, and what do you do next?",
+    "What makes two requests the same request?",
+    "Where could your code still send a customer more than they paid?"
   ]
 }

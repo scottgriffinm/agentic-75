@@ -56,5 +56,10 @@
         }
       ]
     }
+  ],
+  "questions": [
+    "Why count in cents and not in euros with decimals?",
+    "Is your list of payments the shortest one possible? How do you know?",
+    "Which check would catch a mistake your agent made with a refund?"
   ]
 }

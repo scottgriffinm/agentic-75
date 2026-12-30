@@ -56,5 +56,10 @@
         }
       ]
     }
+  ],
+  "questions": [
+    "The computer restarts right after a job finishes, but before you write it down. What happens?",
+    "Why is it dangerous to run a job again when you don't know whether it finished?",
+    "How would you test a restart without restarting anything?"
   ]
 }

@@ -56,5 +56,10 @@
         }
       ]
     }
+  ],
+  "questions": [
+    "Two rules disagree about which product comes first. How did you decide?",
+    "What gets slow when the shop has a million products?",
+    "How would you find out whether forgiving typing mistakes made search worse?"
   ]
 }

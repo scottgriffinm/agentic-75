@@ -56,5 +56,10 @@
         }
       ]
     }
+  ],
+  "questions": [
+    "Two people press Book in the same millisecond. Show me the line that stops the second one.",
+    "A payment succeeds, but the hold ran out while it was going through. What does the customer see?",
+    "Which of these cases did you ask your agent to test, and which did you test yourself?"
   ]
 }

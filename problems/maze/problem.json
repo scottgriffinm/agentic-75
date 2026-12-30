@@ -52,5 +52,10 @@
         }
       ]
     }
+  ],
+  "questions": [
+    "How do you know the way it finds is the quickest, and not just a quick one?",
+    "Why is remembering which squares you've visited not enough once there's a battery?",
+    "What would you ask your agent for, to make sure it handles a warehouse?"
   ]
 }
