@@ -1,6 +1,6 @@
 {
   "title": "Maze Solver",
-  "about": "A robot takes the long way out of a maze.",
+  "about": "Help a robot find the fastest way out of a maze",
   "level": "Easy",
   "minutes": 5,
   "parts": [

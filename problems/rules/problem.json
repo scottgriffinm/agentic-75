@@ -1,6 +1,6 @@
 {
   "title": "Transaction Rules",
-  "about": "A bank lets stolen cards through.",
+  "about": "Block payments made with stolen bank cards",
   "level": "Hard",
   "minutes": 15,
   "parts": [

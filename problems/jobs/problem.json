@@ -1,6 +1,6 @@
 {
   "title": "Job Scheduler",
-  "about": "Nightly jobs run in the wrong order.",
+  "about": "Run a company's nightly jobs in the right order",
   "level": "Hard",
   "minutes": 15,
   "parts": [

@@ -1,6 +1,6 @@
 {
   "title": "Seat Booking",
-  "about": "A cinema sold the same seat to two people.",
+  "about": "Stop a cinema from selling the same seat twice",
   "level": "Hard",
   "minutes": 15,
   "parts": [

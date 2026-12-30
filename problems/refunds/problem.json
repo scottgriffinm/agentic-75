@@ -1,6 +1,6 @@
 {
   "title": "Partial Refunds",
-  "about": "A shop keeps refunding customers twice.",
+  "about": "Stop a payment service from refunding customers twice",
   "level": "Medium",
   "minutes": 10,
   "parts": [

@@ -89,7 +89,7 @@ class Practice(unittest.TestCase):
         self.assertLess(readme.index("## Problems"), readme.index("## How to practice"))
         for name in practice.names():
             problem = practice.load(name)
-            row = f"| [{problem['title']}](problems/{name}) | {problem['level']} |"
+            row = f"| [{problem['title']}](problems/{name}) | {problem['about']} | {problem['level']} |"
             self.assertIn(row, readme)
 
     def test_links_inside_the_repo_work(self):
@@ -101,7 +101,7 @@ class Practice(unittest.TestCase):
 
     def test_the_interviewer_knows_what_to_do(self):
         guide = (practice.ROOT / "INTERVIEW.md").read_text(encoding="utf-8")
-        for command in ("practice.py start", "practice.py check"):
+        for command in ("practice.py start", "practice.py check", "## The next problem"):
             self.assertIn(command, guide)
         self.assertIn("INTERVIEW.md", (practice.ROOT / "README.md").read_text(encoding="utf-8"))
         for name in practice.names():
@@ -110,7 +110,7 @@ class Practice(unittest.TestCase):
     def test_the_prompt_fits_on_the_page(self):
         for name in practice.names():
             self.assertLess(max(map(len, practice.prompt(name).splitlines())), 60)
-        self.assertIn(practice.prompt("cache"), (practice.ROOT / "README.md").read_text(encoding="utf-8"))
+        self.assertIn(practice.prompt(), (practice.ROOT / "README.md").read_text(encoding="utf-8"))
 
     def test_more_work_is_called_a_follow_up(self):
         for name, (_, _, task) in self.runs.items():

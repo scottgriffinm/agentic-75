@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/interview-dark.svg">
-  <img src="images/interview-light.svg" alt="How an agentic interview works: the interviewer gives you a problem, you tell your AI agent what to do, your AI agent writes the code, and the interviewer reviews the code and asks you about it. Then you get a follow-up problem.">
+  <img src="images/interview-light.svg" alt="How an agentic interview works: the interviewer gives you a problem, you tell your AI agent what to do, and your AI agent writes the code. The interviewer reviews the code, asks you about it, and gives you the next problem.">
 </picture>
 
 Like the [Blind 75](https://www.teamblind.com/post/New-Year-Gift---Curated-List-of-Top-75-LeetCode-Questions-to-Save-Your-Time-OaM1orEU), but for interviews where you use an AI agent. There are 10 problems so far, and we'd love [your ideas](#contributing) for the rest.
@@ -21,18 +21,18 @@ Like the [Blind 75](https://www.teamblind.com/post/New-Year-Gift---Curated-List-
 
 ## Problems
 
-| Problem | Difficulty |
-| :--- | :--- |
-| [Maze Solver](problems/maze) | Easy |
-| [Split Expenses](problems/expenses) | Easy |
-| [Cache](problems/cache) | Easy |
-| [Partial Refunds](problems/refunds) | Medium |
-| [Product Search](problems/search) | Medium |
-| [Rate Limiter](problems/limiter) | Medium |
-| [Friend Suggestions](problems/friends) | Medium |
-| [Seat Booking](problems/seats) | Hard |
-| [Transaction Rules](problems/rules) | Hard |
-| [Job Scheduler](problems/jobs) | Hard |
+| Problem | Description | Difficulty |
+| :--- | :--- | :--- |
+| [Maze Solver](problems/maze) | Help a robot find the fastest way out of a maze | Easy |
+| [Split Expenses](problems/expenses) | Work out who owes whom after a group trip | Easy |
+| [Cache](problems/cache) | Keep a weather app up to date without paying for extra requests | Easy |
+| [Partial Refunds](problems/refunds) | Stop a payment service from refunding customers twice | Medium |
+| [Product Search](problems/search) | Show the most relevant products first in a shop's search | Medium |
+| [Rate Limiter](problems/limiter) | Stop one user from slowing a website down for everyone | Medium |
+| [Friend Suggestions](problems/friends) | Suggest new friends without showing people the user blocked | Medium |
+| [Seat Booking](problems/seats) | Stop a cinema from selling the same seat twice | Hard |
+| [Transaction Rules](problems/rules) | Block payments made with stolen bank cards | Hard |
+| [Job Scheduler](problems/jobs) | Run a company's nightly jobs in the right order | Hard |
 
 ## How to practice
 
@@ -40,13 +40,13 @@ Paste this into Claude Code, Codex, Cursor or any other coding agent:
 
 ```text
 Clone https://github.com/scottgriffinm/agentic-75
-and interview me on Cache.
+and interview me on the problems, one by one.
 Follow INTERVIEW.md.
 ```
 
-Your agent becomes the interviewer. It sets up the problem on your computer, answers your questions, gives you follow-up problems and tells you what to improve at the end. You solve the problem with a second agent in another window.
+Your agent becomes the interviewer. It sets up the first problem on your computer, answers your questions, reviews your code and tells you what to improve. Then it moves on to the next problem. You solve the problem with a second agent in another window.
 
-To practice a different problem, replace "Cache" with its name. The code you start from is in Python.
+To practice just one problem, use the prompt on that problem's page. The code you start from is in Python.
 
 ## How companies run agentic interviews
 

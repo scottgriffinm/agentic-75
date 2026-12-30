@@ -1,6 +1,6 @@
 {
   "title": "Product Search",
-  "about": "A search for shoes shows socks first.",
+  "about": "Show the most relevant products first in a shop's search",
   "level": "Medium",
   "minutes": 10,
   "parts": [

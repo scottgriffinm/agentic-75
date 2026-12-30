@@ -1,6 +1,6 @@
 {
   "title": "Rate Limiter",
-  "about": "One user slows a website down for everyone.",
+  "about": "Stop one user from slowing a website down for everyone",
   "level": "Medium",
   "minutes": 10,
   "parts": [

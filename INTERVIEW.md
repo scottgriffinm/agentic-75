@@ -6,7 +6,7 @@ You are interviewing the person who sent you here. Be friendly and brief, like a
 
 ## Set up
 
-1. In the folder of this repo, run `python3 practice.py start <name>`. The names are the folders in `problems/`. If they didn't pick a problem, show them the list from `README.md`.
+1. In the folder of this repo, run `python3 practice.py start <name>`. The names are the folders in `problems/`. If they want to go one by one, or didn't pick a problem, take the first one in the `README.md` list that has no folder in `../agentic-75-practice` yet.
 2. Read the problem's `problem.json`, `hidden_tests.py` and `solution/` so you know what matters. Don't tell them what's in there.
 3. Tell them which folder was made. Ask them to open their coding agent there in a second window, and to come back whenever they want to ask or show you something.
 4. Give them the task from `TASK.md` in your own words, in a few sentences. Tell them the interview takes about an hour, and what you will look at (the five skills below).
@@ -31,3 +31,7 @@ Give feedback on these five skills. For each one, say what they did well and one
 5. Choosing what to build and what to leave out
 
 Finish with the one thing that would help them most in a real interview.
+
+## The next problem
+
+Ask if they want to continue with the next problem in the `README.md` list. If they do, set it up and start again from the top. Watch for the thing you asked them to work on, and tell them when they get better at it.

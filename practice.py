@@ -43,12 +43,9 @@ def heading(number, stage):
     return f"Follow-up {number}" + (f": {stage['title']}" if stage.get("title") else "")
 
 
-def prompt(name):
-    return (
-        "Clone https://github.com/scottgriffinm/agentic-75\n"
-        f"and interview me on {load(name)['title']}.\n"
-        "Follow INTERVIEW.md."
-    )
+def prompt(name=None):
+    problem = load(name)["title"] if name else "the problems, one by one"
+    return f"Clone https://github.com/scottgriffinm/agentic-75\nand interview me on {problem}.\nFollow INTERVIEW.md."
 
 
 def task(problem, part):
