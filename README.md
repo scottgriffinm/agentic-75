@@ -52,15 +52,9 @@ and interview me on the problems, one by one.
 Follow INTERVIEW.md.
 ```
 
-Your agent becomes the interviewer. It sets up the first problem on your computer, answers your questions, reviews your code and tells you what to improve. Then it moves on to the next problem. You solve the problem with a second agent in another window.
-
-Each problem comes with its own environment: a small project with code and a few tests. The interviewer has more tests, and runs them when you say you're done.
-
-To practice just one problem, use the prompt on that problem's page. The code you start from is in Python.
+Your agent becomes the interviewer. Solve the problem with a second agent in another window.
 
 ## How companies run agentic interviews
-
-Click a company to see its interview step by step, what it looks for, and where the information comes from.
 
 | Company | Interview format | Published |
 | :--- | :--- | :--- |
