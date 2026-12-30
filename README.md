@@ -44,7 +44,7 @@ and interview me on Cache.
 Follow INTERVIEW.md.
 ```
 
-Your agent becomes the interviewer. It sets up the problem on your computer, answers your questions, gives you follow-up problems and scores you at the end. You solve the problem with a second agent in another window.
+Your agent becomes the interviewer. It sets up the problem on your computer, answers your questions, gives you follow-up problems and tells you what to improve at the end. You solve the problem with a second agent in another window.
 
 To practice a different problem, replace "Cache" with its name. The code you start from is in Python.
 
