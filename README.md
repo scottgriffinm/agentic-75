@@ -70,11 +70,9 @@ From what they've published about scoring these interviews:
 
 ## Key numbers
 
-| | |
-| --- | --- |
-| **24 companies** | have an AI coding round, up from 2 in June 2025 ([Nyrion](https://nyrion.ai/research/ai-coding-interviews-2026)) |
-| **46%** | of hiring teams allow AI in interviews, and 34% ban it ([CoderPad](https://coderpad.io/survey-reports/coderpad-state-of-tech-hiring-2026/)) |
-| **#1 signal** | recruiters look for when AI is allowed: catching and fixing its mistakes ([CoderPad](https://coderpad.io/blog/interviewing/5-skills-of-the-future-developer-a-framework-for-evaluating-ai-fluency/)) |
+- **24 companies** have an AI coding round, up from 2 in June 2025 ([Nyrion](https://nyrion.ai/research/ai-coding-interviews-2026))
+- **46%** of hiring teams allow AI in interviews, and 34% ban it ([CoderPad](https://coderpad.io/survey-reports/coderpad-state-of-tech-hiring-2026/))
+- **Catching and fixing the AI's mistakes** is the top thing recruiters look for when AI is allowed ([CoderPad](https://coderpad.io/blog/interviewing/5-skills-of-the-future-developer-a-framework-for-evaluating-ai-fluency/))
 
 ## Other great repos
 
