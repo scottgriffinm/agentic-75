@@ -85,12 +85,12 @@ class Practice(unittest.TestCase):
 
     def test_the_readme_lists_every_problem_as_it_is(self):
         readme = (practice.ROOT / "README.md").read_text(encoding="utf-8")
-        self.assertIn(f"The first {len(practice.names())} are here", readme)
-        self.assertLess(readme.index("## Question list"), readme.index("## How to practice"))
+        self.assertIn(f"{len(practice.names())} problems so far", readme)
+        self.assertLess(readme.index("## Problems"), readme.index("## How to practice"))
         for name in practice.names():
             problem = practice.load(name)
-            row = f"| [{problem['title']}](problems/{name}) | {problem['about']} | {problem['level']} |"
-            self.assertIn(row, readme.replace("'", "’"))
+            row = f"| {practice.LEVELS[problem['level']]} {problem['level']} | [{problem['title']}](problems/{name}) | {problem['topic']} |"
+            self.assertIn(row, readme)
 
     def test_links_inside_the_repo_work(self):
         for page in practice.ROOT.rglob("*.md"):

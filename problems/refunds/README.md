@@ -1,6 +1,6 @@
 # Partial Refunds
 
-Medium · three parts · [all problems](../../README.md#question-list)
+🟡 Medium · Payments · [All problems](../../README.md#problems)
 
 Some customers were refunded twice for the same payment. Direct your agent to find out why and fix it.
 
@@ -17,7 +17,7 @@ For example:
 python3 practice.py start refunds
 ```
 
-In an interview, you'd only see each part after finishing the one before. Try it that way first.
+Finish each part before you open the next one.
 
 <details>
 <summary>Part 2: Refund part of a payment</summary>

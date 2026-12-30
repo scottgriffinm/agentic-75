@@ -1,6 +1,6 @@
 # Maze Solver
 
-Easy · three parts · [all problems](../../README.md#question-list)
+🟢 Easy · Graph search · [All problems](../../README.md#problems)
 
 A robot gets out of every maze, but it often takes the long way. Direct your agent to find out why and fix it.
 
@@ -17,7 +17,7 @@ For example:
 python3 practice.py start maze
 ```
 
-In an interview, you'd only see each part after finishing the one before. Try it that way first.
+Finish each part before you open the next one.
 
 <details>
 <summary>Part 2: Drive around the mud</summary>

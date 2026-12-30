@@ -13,6 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 PROBLEMS = ROOT / "problems"
+LEVELS = {"Easy": "🟢", "Medium": "🟡", "Hard": "🔴"}
 DESKS = ROOT.parent / "agentic-75-practice"
 
 
@@ -53,9 +54,9 @@ def task(problem, part):
 def page(name):
     problem = load(name)
     first, *later = problem["parts"]
-    lines = [f"# {problem['title']}", "", f"{problem['level']} · three parts · [all problems](../../README.md#question-list)", ""]
+    lines = [f"# {problem['title']}", "", f"{LEVELS[problem['level']]} {problem['level']} · {problem['topic']} · [All problems](../../README.md#problems)", ""]
     lines += describe(first) + ["", "```bash", f"python3 practice.py start {name}", "```", ""]
-    lines += ["In an interview, you'd only see each part after finishing the one before. Try it that way first.", ""]
+    lines += ["Finish each part before you open the next one.", ""]
     for number, stage in enumerate(later, 2):
         lines += ["<details>", f"<summary>{heading(number, stage)}</summary>", ""] + describe(stage) + ["", "</details>", ""]
     lines += ["<details>", "<summary>What an interviewer might ask you afterwards</summary>", ""]

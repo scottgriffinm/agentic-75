@@ -1,6 +1,7 @@
 {
   "title": "Product Search",
   "about": "A search for shoes shows socks first.",
+  "topic": "Search ranking",
   "level": "Medium",
   "minutes": 10,
   "parts": [

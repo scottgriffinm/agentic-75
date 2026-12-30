@@ -1,6 +1,6 @@
 # Job Scheduler
 
-Hard · three parts · [all problems](../../README.md#question-list)
+🔴 Hard · Scheduling · [All problems](../../README.md#problems)
 
 Every night a company runs a list of jobs, and some of them start before the jobs they need. Direct your agent to find out why and fix it.
 
@@ -17,7 +17,7 @@ For example:
 python3 practice.py start jobs
 ```
 
-In an interview, you'd only see each part after finishing the one before. Try it that way first.
+Finish each part before you open the next one.
 
 <details>
 <summary>Part 2: Carry on when a job fails</summary>

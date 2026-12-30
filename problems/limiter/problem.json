@@ -1,6 +1,7 @@
 {
   "title": "Rate Limiter",
   "about": "One user slows a website down for everyone.",
+  "topic": "Distributed systems",
   "level": "Medium",
   "minutes": 10,
   "parts": [

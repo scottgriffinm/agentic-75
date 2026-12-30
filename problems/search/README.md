@@ -1,6 +1,6 @@
 # Product Search
 
-Medium · three parts · [all problems](../../README.md#question-list)
+🟡 Medium · Search ranking · [All problems](../../README.md#problems)
 
 People who search the shop for shoes see socks first. Direct your agent to find out why and fix it.
 
@@ -17,7 +17,7 @@ For example:
 python3 practice.py start search
 ```
 
-In an interview, you'd only see each part after finishing the one before. Try it that way first.
+Finish each part before you open the next one.
 
 <details>
 <summary>Part 2: Forgive typing mistakes</summary>

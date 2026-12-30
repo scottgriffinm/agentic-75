@@ -1,6 +1,7 @@
 {
   "title": "Transaction Rules",
   "about": "A bank lets stolen cards through.",
+  "topic": "Fraud detection",
   "level": "Hard",
   "minutes": 15,
   "parts": [

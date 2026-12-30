@@ -1,6 +1,6 @@
 # Rate Limiter
 
-Medium · three parts · [all problems](../../README.md#question-list)
+🟡 Medium · Distributed systems · [All problems](../../README.md#problems)
 
 One user sent thousands of requests, and the website stopped answering everyone. Direct your agent to find out why and fix it.
 
@@ -17,7 +17,7 @@ For example:
 python3 practice.py start limiter
 ```
 
-In an interview, you'd only see each part after finishing the one before. Try it that way first.
+Finish each part before you open the next one.
 
 <details>
 <summary>Part 2: Say how long to wait</summary>

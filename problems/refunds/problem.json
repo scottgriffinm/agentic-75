@@ -1,6 +1,7 @@
 {
   "title": "Partial Refunds",
   "about": "A shop keeps refunding customers twice.",
+  "topic": "Payments",
   "level": "Medium",
   "minutes": 10,
   "parts": [

@@ -1,6 +1,6 @@
 # Seat Booking
 
-Hard · three parts · [all problems](../../README.md#question-list)
+🔴 Hard · Concurrency · [All problems](../../README.md#problems)
 
 A cinema sold the same seat to two people. Direct your agent to find out why and fix it.
 
@@ -17,7 +17,7 @@ For example:
 python3 practice.py start seats
 ```
 
-In an interview, you'd only see each part after finishing the one before. Try it that way first.
+Finish each part before you open the next one.
 
 <details>
 <summary>Part 2: Hold seats</summary>
