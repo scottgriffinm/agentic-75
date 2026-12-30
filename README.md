@@ -48,6 +48,7 @@ The hidden tests check things the task only hints at. Pass them and the next par
 Companies with a coding round where you can use AI, by when each was first seen in public:
 
 ```mermaid
+%%{init: {"xyChart": {"width": 700, "height": 260}, "themeVariables": {"xyChart": {"plotColorPalette": "#2f6feb"}}}}%%
 xychart-beta
     x-axis ["Jun 2025", "Sep 2025", "Dec 2025", "Mar 2026", "Jun 2026", "Sep 2026", "Dec 2026"]
     y-axis "Companies" 0 --> 25
