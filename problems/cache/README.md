@@ -1,6 +1,6 @@
 # Cache
 
-Easy · three parts · [all problems](../../README.md#the-list)
+Easy · three parts · [all problems](../../README.md#question-list)
 
 The weather app sometimes shows yesterday’s forecast. Direct your agent to find out why and fix it.
 

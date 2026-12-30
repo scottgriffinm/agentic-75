@@ -1,6 +1,6 @@
 # Partial Refunds
 
-Medium · three parts · [all problems](../../README.md#the-list)
+Medium · three parts · [all problems](../../README.md#question-list)
 
 Some customers were refunded twice for the same payment. Direct your agent to find out why and fix it.
 

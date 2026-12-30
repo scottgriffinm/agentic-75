@@ -86,7 +86,7 @@ class Practice(unittest.TestCase):
     def test_the_readme_lists_every_problem_as_it_is(self):
         readme = (practice.ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn(f"The first {len(practice.names())} are here", readme)
-        self.assertLess(readme.index("## The list"), readme.index("## How to practice"))
+        self.assertLess(readme.index("## Question list"), readme.index("## How to practice"))
         for name in practice.names():
             problem = practice.load(name)
             row = f"| [{problem['title']}](problems/{name}) | {problem['about']} | {problem['level']} |"

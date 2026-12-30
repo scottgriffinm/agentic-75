@@ -1,6 +1,6 @@
 # Rate Limiter
 
-Medium · three parts · [all problems](../../README.md#the-list)
+Medium · three parts · [all problems](../../README.md#question-list)
 
 One user sent thousands of requests, and the website stopped answering everyone. Direct your agent to find out why and fix it.
 

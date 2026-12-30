@@ -53,7 +53,7 @@ def task(problem, part):
 def page(name):
     problem = load(name)
     first, *later = problem["parts"]
-    lines = [f"# {problem['title']}", "", f"{problem['level']} · three parts · [all problems](../../README.md#the-list)", ""]
+    lines = [f"# {problem['title']}", "", f"{problem['level']} · three parts · [all problems](../../README.md#question-list)", ""]
     lines += describe(first) + ["", "```bash", f"python3 practice.py start {name}", "```", ""]
     lines += ["In an interview, you'd only see each part after finishing the one before. Try it that way first.", ""]
     for number, stage in enumerate(later, 2):

@@ -1,6 +1,6 @@
 # Seat Booking
 
-Hard · three parts · [all problems](../../README.md#the-list)
+Hard · three parts · [all problems](../../README.md#question-list)
 
 A cinema sold the same seat to two people. Direct your agent to find out why and fix it.
 

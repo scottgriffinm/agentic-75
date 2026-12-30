@@ -1,6 +1,6 @@
 # Transaction Rules
 
-Hard · three parts · [all problems](../../README.md#the-list)
+Hard · three parts · [all problems](../../README.md#question-list)
 
 A bank approved payments with cards that were reported stolen. Direct your agent to find out why and fix it.
 

@@ -1,6 +1,6 @@
 # Job Scheduler
 
-Hard · three parts · [all problems](../../README.md#the-list)
+Hard · three parts · [all problems](../../README.md#question-list)
 
 Every night a company runs a list of jobs, and some of them start before the jobs they need. Direct your agent to find out why and fix it.
 

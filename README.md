@@ -2,13 +2,27 @@
 
 **Curated list of top agentic engineering interview questions to save your time.**
 
-Like the Blind 75, for interviews where you work with an AI agent. The first 10 are here, and the list is growing to 75 with [your help](#help-pick-the-rest).
+## What is this?
 
-[The list](#the-list) · [How to practice](#how-to-practice) · [Why now](#why-now) · [How companies run it](#how-companies-run-it) · [What they look for](#what-they-look-for) · [More practice](#more-good-practice) · [Help](#help-pick-the-rest) · [Questions](#questions)
+Like the [Blind 75](https://www.teamblind.com/post/New-Year-Gift---Curated-List-of-Top-75-LeetCode-Questions-to-Save-Your-Time-OaM1orEU), but for interviews where you use an AI agent. It's free. The first 10 are here, and [your suggestions](#contributing) will fill the rest.
 
-## The list
+- [Question list](#question-list)
+- [How to practice](#how-to-practice)
+- [What interviewers look for](#what-interviewers-look-for)
+- [Interview formats by company](#interview-formats-by-company)
+- [Trends](#trends)
+- [Related](#related)
+- [Contributing](#contributing)
+- [FAQ](#faq)
 
-| Problem | What's wrong | Level |
+## Who is this for?
+
+- Software engineers with an interview coming up that allows AI
+- Interviewers who need better questions
+
+## Question list
+
+| Problem | Description | Difficulty |
 | --- | --- | --- |
 | [Maze Solver](problems/maze) | A robot takes the long way out of a maze. | Easy |
 | [Split Expenses](problems/expenses) | Friends leave a trip owing the wrong amounts. | Easy |
@@ -21,11 +35,11 @@ Like the Blind 75, for interviews where you work with an AI agent. The first 10 
 | [Transaction Rules](problems/rules) | A bank lets stolen cards through. | Hard |
 | [Job Scheduler](problems/jobs) | Nightly jobs run in the wrong order. | Hard |
 
-Each one starts with a bug, then adds a feature, then adds something that fights with what you built. They're written for this list and aren't any company's real questions.
+Every question has three parts: fix a bug, add a feature, then handle a harder requirement.
 
 ## How to practice
 
-You can read every problem right here. To solve one, you need Python 3 on a Mac or Linux, and any coding agent.
+You need Python 3, a Mac or Linux, and any coding agent.
 
 ```bash
 git clone https://github.com/scottgriffinm/agentic-75
@@ -33,39 +47,24 @@ cd agentic-75
 python3 practice.py start cache
 ```
 
-Open your agent in the new folder. Read `TASK.md` yourself before you ask for anything. When you think you're done:
+1. Open your agent in the new folder and read `TASK.md`.
+2. Solve part 1 with your agent.
+3. Run `python3 practice.py check cache`. If the hidden tests pass, you get the next part.
+4. After part 3, answer the interviewer's questions out loud without your agent.
 
-```bash
-python3 practice.py check cache
-```
+A strong agent can pass many of these on its own. In an interview you also have to explain the code and catch the agent's mistakes, so practice that too.
 
-The hidden tests check things the task only hints at. Pass them and the next part opens.
+## What interviewers look for
 
-**Passing isn't the goal.** A strong agent can pass many of these from the task alone. An interviewer is watching you, so practice that part: say what you expect before the agent answers, find what it missed, and answer the questions at the end out loud, without it.
+- Ask about unclear requirements before you start
+- Break the work into small steps
+- Test the agent's code, including edge cases
+- Notice when the agent is wrong
+- Explain every line you submit
 
-## Why now
+## Interview formats by company
 
-Companies with a coding round where you can use AI, by when each was first seen in public:
-
-```mermaid
-%%{init: {"xyChart": {"width": 700, "height": 260}, "themeVariables": {"xyChart": {"plotColorPalette": "#2f6feb"}}}}%%
-xychart-beta
-    x-axis ["Jun 2025", "Sep 2025", "Dec 2025", "Mar 2026", "Jun 2026", "Sep 2026", "Dec 2026"]
-    y-axis "Companies" 0 --> 25
-    bar [2, 4, 8, 13, 18, 23, 24]
-```
-
-Counted from [Nyrion's list](https://nyrion.ai/research/ai-coding-interviews-2026). They sell interview practice, and it only includes companies they found.
-
-- **Google** is [piloting interviews with Gemini](https://finance.yahoo.com/sectors/technology/articles/asking-kid-math-test-without-151500986.html), and a spokesperson confirmed it to Business Insider in 2026.
-- **Meta** [told employees](https://www.404media.co/meta-is-going-to-let-job-candidates-use-ai-during-coding-tests/) in July 2025 that some candidates would get an AI assistant.
-- **Hiring teams are split.** In [CoderPad's 2026 survey](https://coderpad.io/survey-reports/coderpad-state-of-tech-hiring-2026/), 46% allow AI in interviews, 34% don't, and 20% decide case by case.
-
-I couldn't find one good list to practice for this, just good problems scattered everywhere. So I'm collecting them here. I'm not the expert. I'm hoping you are.
-
-## How companies run it
-
-Only what companies have written themselves. Formats change, so ask your recruiter.
+From the companies' own posts. Formats change, so check with your recruiter.
 
 | Company | What you do | Date |
 | --- | --- | --- |
@@ -78,21 +77,23 @@ Only what companies have written themselves. Formats change, so ask your recruit
 | [Anthropic](https://www.anthropic.com/engineering/AI-resistant-technical-evaluations) | A performance engineering take-home where AI is allowed. Other take-homes are without AI unless they say so | Jan 2026 |
 | [Canva](https://www.canva.dev/blog/engineering/yes-you-can-use-ai-in-our-interviews/) | Solve a big, vague, realistic problem with your own AI tools | Jun 2025 |
 
-Know another one? [Add it.](https://github.com/scottgriffinm/agentic-75/issues/new/choose)
+## Trends
 
-## What they look for
+Companies with a coding round that allows AI, by the date each was first reported ([Nyrion](https://nyrion.ai/research/ai-coding-interviews-2026), which sells interview practice):
 
-The same things come up again and again in those posts:
+```mermaid
+%%{init: {"xyChart": {"width": 700, "height": 260}, "themeVariables": {"xyChart": {"plotColorPalette": "#2f6feb"}}}}%%
+xychart-beta
+    x-axis ["Jun 2025", "Sep 2025", "Dec 2025", "Mar 2026", "Jun 2026", "Sep 2026", "Dec 2026"]
+    y-axis "Companies" 0 --> 25
+    bar [2, 4, 8, 13, 18, 23, 24]
+```
 
-1. **You understand the problem first.** You ask about what's missing before you hand anything to the agent.
-2. **You split up the work.** The agent gets clear pieces, and the plan stays yours.
-3. **You check it.** You run it early, try the awkward cases and don't trust work because it looks finished.
-4. **You catch mistakes.** You notice when the agent is confidently wrong, and you push back.
-5. **You can explain it.** Every line you keep is yours, whoever typed it.
+- Jul 2025: [Meta tells employees some candidates can use AI](https://www.404media.co/meta-is-going-to-let-job-candidates-use-ai-during-coding-tests/) (404 Media)
+- 2026: [Google confirms it will test interviews with Gemini](https://finance.yahoo.com/sectors/technology/articles/asking-kid-math-test-without-151500986.html) (Yahoo Finance, citing Business Insider)
+- 2026: [46% of hiring teams allow AI in interviews, 34% don't, 20% decide case by case](https://coderpad.io/survey-reports/coderpad-state-of-tech-hiring-2026/) (CoderPad)
 
-## More good practice
-
-Other people got here first and made good things. The best problems from these can join the list, linked and credited to the people who made them.
+## Related
 
 - [AI Coding Interview Practice](https://github.com/azizu06/ai-coding-interview-practice): ten timed problems, and a prompt that turns your agent into the interviewer
 - [AI-Round](https://github.com/harshvani01/AI-round): fifteen exercises, including reviewing an agent's pull requests
@@ -110,34 +111,30 @@ Other people got here first and made good things. The best problems from these c
 - [Arboretum](https://github.com/IVIR3zaM/Arboretum): bugs the tests can't see
 - [Vibe Coding Interview Notes](https://github.com/SihaoLiu/vibe-agentic-interview-notes): questions to talk through
 
-## Help pick the rest
+## Contributing
 
-You don't need to write any code. Each of these takes about a minute:
+No code needed:
 
-- **[Suggest a problem](https://github.com/scottgriffinm/agentic-75/issues/new?template=idea.yml).** Half an idea is fine. So is a link, or a time an agent got something wrong and you caught it.
-- **[Add a company](https://github.com/scottgriffinm/agentic-75/issues/new?template=company.yml).** Link to where they describe their interview.
-- **[Say what's wrong](https://github.com/scottgriffinm/agentic-75/issues/new).** A problem that's unfair, boring or too easy shouldn't be in the 75.
+- [Suggest a question](https://github.com/scottgriffinm/agentic-75/issues/new?template=idea.yml). A rough idea or a link is enough.
+- [Add a company's interview format](https://github.com/scottgriffinm/agentic-75/issues/new?template=company.yml)
+- [Report a problem](https://github.com/scottgriffinm/agentic-75/issues/new)
 
-A problem belongs on the list when it looks like real work, takes judgment as well as code, and can be checked. We never use a company's private questions.
+To write a question yourself, see [CONTRIBUTING.md](CONTRIBUTING.md). You'll be credited. Please don't share a company's private questions.
 
-Everyone whose idea is used is credited. To write a problem yourself, see [CONTRIBUTING.md](CONTRIBUTING.md).
+## FAQ
 
-## Questions
+**Are these real interview questions?** No. They're original questions based on how companies describe their interviews.
 
-**Won't the next AI models have seen these?** Probably, and the solutions are public anyway. That would ruin a benchmark, but here you're the one practicing, not the model. We'll keep updating the problems and swapping out the ones that go stale.
+**Won't the next AI models be trained on these?** Probably. It's still good practice for you, and we'll update the questions regularly.
 
-**Who decides what's in the 75?** I do for now, in the open, and anyone can argue with it in the issues. I'd like that to become a group of people who run these interviews.
-
-**Is this official?** No. No company here has endorsed it.
-
-**What's in it for you?** I'm also making a paid practice app that uses these problems. The list stays free either way.
-
-**Can I use these to interview people?** Yes, but give them a twist first, so nobody has seen your version. Have an agent plant a new bug:
+**Can I use these to interview people?** Yes, but change them first, because the solutions are public. You can have an agent plant a new bug:
 
 > Add one realistic bug to this code, the kind a good engineer could miss in review. Don't add comments or hints. Then write a test that fails because of it and passes without it, and show the test only to me.
 
-Run the test yourself before you use it, because agents sometimes plant a bug that isn't one.
+Check the bug yourself before you use it.
+
+**Who made this?** [Scott Griffin](https://github.com/scottgriffinm). I couldn't find a good list, so I started one. I'm also making a paid practice app that uses these questions. This list will stay free.
 
 ## License
 
-[MIT](LICENSE), and so is anything you contribute. Anyone can use it, including in things they sell.
+[MIT](LICENSE)

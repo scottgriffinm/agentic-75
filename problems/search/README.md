@@ -1,6 +1,6 @@
 # Product Search
 
-Medium · three parts · [all problems](../../README.md#the-list)
+Medium · three parts · [all problems](../../README.md#question-list)
 
 People who search the shop for shoes see socks first. Direct your agent to find out why and fix it.
 
