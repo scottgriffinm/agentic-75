@@ -15,7 +15,7 @@ Most of these interviews ask you to do the same four things:
 
 Many companies still keep at least one round without AI, so practice that too.
 
-## In the company's own words
+## From the companies themselves
 
 ### Omnea
 
