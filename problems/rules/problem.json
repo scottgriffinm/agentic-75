@@ -1,0 +1,58 @@
+{
+  "title": "Transaction Rules",
+  "about": "A bank lets stolen cards through.",
+  "level": "Hard",
+  "minutes": 15,
+  "parts": [
+    {
+      "summary": "A bank approved payments with cards that were reported stolen. Direct your agent to find out why and fix it.",
+      "requirements": [
+        "Every payment gets one answer, which is approve, review or block.",
+        "A stolen card should always be blocked.",
+        "Shops send card numbers with spaces or dashes, or without them.",
+        "Payments under 10.00 skip the checks of the country and the amount."
+      ],
+      "examples": [
+        {
+          "request": "3.00 with a stolen card",
+          "answer": "block"
+        },
+        {
+          "request": "3.00 from another country",
+          "answer": "approve"
+        }
+      ]
+    },
+    {
+      "title": "Catch thieves who test a card",
+      "summary": "Thieves try out a card with many small payments before they buy something big.",
+      "requirements": [
+        "Send a payment to review when the same card already made three payments in the ten minutes before it.",
+        "Payments can arrive late and in the wrong order, so go by the time in the payment.",
+        "Shops send a payment again when they get no answer. It’s still the same payment and gets the same answer."
+      ],
+      "examples": [
+        {
+          "request": "four payments of 1.00 in five minutes",
+          "answer": "approve, approve, approve, review"
+        }
+      ]
+    },
+    {
+      "title": "Report a stolen card",
+      "summary": "Owners often notice hours later that their card is gone. Add report(card, since), with the time the card was stolen. It returns the ids of the approved payments that the bank has to pay back, oldest first.",
+      "requirements": [
+        "Every payment made with the card from that time on was made by the thief.",
+        "Payments the owner made before that time are fine, even when they arrive after the report.",
+        "Payments in review that the thief made should be blocked.",
+        "An owner may call again with an earlier time. Never pay the same payment back twice."
+      ],
+      "examples": [
+        {
+          "request": "approved at 10:00 and 12:00, stolen since 11:00",
+          "answer": "only the payment of 12:00"
+        }
+      ]
+    }
+  ]
+}

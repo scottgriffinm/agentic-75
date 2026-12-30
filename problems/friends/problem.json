@@ -1,0 +1,64 @@
+{
+  "title": "Friend Suggestions",
+  "about": "A social app suggests people you blocked.",
+  "level": "Medium",
+  "minutes": 10,
+  "parts": [
+    {
+      "summary": "A social app suggested people that users had blocked. Direct your agent to find out why and fix it.",
+      "requirements": [
+        "Suggest friends of friends, and start with the people who have the most friends in common.",
+        "People with equally many friends in common come in alphabetical order.",
+        "Two people should never be suggested to each other when either of them has blocked the other."
+      ],
+      "examples": [
+        {
+          "request": "Ana and Dia both know Ben and Cem, and Ana and Eva both know Ben",
+          "answer": "for Ana: dia, eva"
+        },
+        {
+          "request": "the same, but Dia has blocked Ana",
+          "answer": "for Ana: eva"
+        }
+      ]
+    },
+    {
+      "title": "Shorter and fuller lists",
+      "summary": "Some people get hundreds of suggestions and new users get none.",
+      "requirements": [
+        "Show at most five people.",
+        "When there are fewer than five, fill the list with people from the same city, in alphabetical order.",
+        "Add dismiss(user, other), so that the other person isn’t suggested to that user for 30 days."
+      ],
+      "examples": [
+        {
+          "request": "a new user in Oslo without friends",
+          "answer": "five people from Oslo"
+        },
+        {
+          "request": "Ana dismisses Dia",
+          "answer": "Dia comes back after 30 days"
+        }
+      ]
+    },
+    {
+      "title": "Hidden friend lists",
+      "summary": "Show a reason with every suggestion, and return pairs such as (\"dia\", \"2 friends in common\") or (\"eva\", \"Lives in Oslo\").",
+      "requirements": [
+        "People can now hide their friend list, and people.hides_friends(user) tells you who does.",
+        "Nobody should be able to find out from a suggestion or a reason who is on a hidden list.",
+        "Someone who hides their list can still be suggested, as long as it doesn’t give their list away."
+      ],
+      "examples": [
+        {
+          "request": "Ana and Dia both know Ben, and Ben hides his list",
+          "answer": "Dia isn’t suggested because of Ben"
+        },
+        {
+          "request": "one friend in common",
+          "answer": "1 friend in common"
+        }
+      ]
+    }
+  ]
+}

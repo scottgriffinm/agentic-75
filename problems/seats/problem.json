@@ -1,0 +1,60 @@
+{
+  "title": "Seat Booking",
+  "about": "A cinema sold the same seat to two people.",
+  "level": "Hard",
+  "minutes": 15,
+  "parts": [
+    {
+      "summary": "A cinema sold the same seat to two people. Direct your agent to find out why and fix it.",
+      "requirements": [
+        "The website runs on several servers, and many people book the same show at the same moment.",
+        "People who book different seats should all get them.",
+        "Friends want to sit together, so give a customer all the seats they asked for or none."
+      ],
+      "examples": [
+        {
+          "request": "Ana and Ben both book A1",
+          "answer": "one gets A1, the other gets BookingError"
+        },
+        {
+          "request": "Ana books A1 while Ben books A2",
+          "answer": "both get their seats"
+        }
+      ]
+    },
+    {
+      "title": "Hold seats",
+      "summary": "People lose their seats while they look for their card. Add hold(request), which takes the same request as book().",
+      "requirements": [
+        "A hold keeps the seats for one customer for ten minutes. Then anyone can have them.",
+        "The customer turns the hold into a booking with book().",
+        "Some people try to keep a whole row, so a customer can hold six seats at most."
+      ],
+      "examples": [
+        {
+          "request": "Ana holds A1, then Ben books A1",
+          "answer": "BookingError for Ben"
+        },
+        {
+          "request": "Ben books A1 eleven minutes later",
+          "answer": "Ben gets A1"
+        }
+      ]
+    },
+    {
+      "title": "Take payment",
+      "summary": "book() now has to take 12.00 for each seat, using charge() in the new file payments.py.",
+      "requirements": [
+        "A payment can take longer than ten minutes, be declined or get no answer. Raise BookingError when it fails.",
+        "People press Book again when nothing seems to happen.",
+        "Nobody should pay for a seat they don’t get, and no seat should be empty on the night because of a failed payment."
+      ],
+      "examples": [
+        {
+          "request": "Ana books A1, but her card is declined",
+          "answer": "BookingError, and A1 is free"
+        }
+      ]
+    }
+  ]
+}

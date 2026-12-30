@@ -1,0 +1,19 @@
+name: Suggest a problem
+description: A problem, half an idea, or a story
+title: "Idea: "
+body:
+  - type: textarea
+    attributes:
+      label: What's the idea?
+      description: A few sentences is enough. A link to a problem you like works too.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: How should we credit you?
+  - type: checkboxes
+    attributes:
+      label: Before you send it
+      options:
+        - label: This isn't a company's private interview question, and I'm happy for it to be used under the MIT license.
+          required: true

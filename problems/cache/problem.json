@@ -1,0 +1,56 @@
+{
+  "title": "Cache",
+  "about": "A weather app shows yesterday’s forecast.",
+  "level": "Easy",
+  "minutes": 5,
+  "parts": [
+    {
+      "summary": "The weather app sometimes shows yesterday’s forecast. Direct your agent to find out why and fix it.",
+      "requirements": [
+        "The weather service makes a new forecast every hour.",
+        "Every request to the weather service costs money.",
+        "People type the same city in different ways."
+      ],
+      "examples": [
+        {
+          "request": "Paris, two hours after the last look",
+          "answer": "a new forecast"
+        },
+        {
+          "request": "Paris, ten minutes later",
+          "answer": "the saved forecast"
+        }
+      ]
+    },
+    {
+      "title": "Save fewer cities",
+      "summary": "The app runs out of memory because it saves every city anyone looks up.",
+      "requirements": [
+        "Save 100 cities at most.",
+        "Keep the cities people come back to.",
+        "A search engine looks up thousands of towns every night."
+      ],
+      "examples": [
+        {
+          "request": "a new city when 100 are saved",
+          "answer": "its forecast, and one saved city is dropped"
+        }
+      ]
+    },
+    {
+      "title": "Work when the service is down",
+      "summary": "The weather service sometimes doesn’t answer, and fetch() in weather.py raises Unavailable.",
+      "requirements": [
+        "People would rather see an old forecast than none, as long as they can tell. Add \"old\": True to it.",
+        "Yesterday’s forecast is still worse than none.",
+        "The app freezes for ten seconds every time the service doesn’t answer."
+      ],
+      "examples": [
+        {
+          "request": "Paris, two hours later, but the service is down",
+          "answer": "the saved forecast with \"old\": True"
+        }
+      ]
+    }
+  ]
+}

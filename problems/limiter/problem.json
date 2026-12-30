@@ -1,0 +1,64 @@
+{
+  "title": "Rate Limiter",
+  "about": "One user slows a website down for everyone.",
+  "level": "Medium",
+  "minutes": 10,
+  "parts": [
+    {
+      "summary": "One user sent thousands of requests, and the website stopped answering everyone. Direct your agent to find out why and fix it.",
+      "requirements": [
+        "Every user can make 10 requests in any 60 seconds.",
+        "Requests of one user should never use up those of another.",
+        "A request that was refused doesn’t count."
+      ],
+      "examples": [
+        {
+          "request": "Ana’s 11th request in a minute",
+          "answer": "False"
+        },
+        {
+          "request": "Ben’s first request in that minute",
+          "answer": "True"
+        }
+      ]
+    },
+    {
+      "title": "Say how long to wait",
+      "summary": "Apps keep trying because they don’t know when they can come back. Add wait(user), which returns the seconds until the user’s next request is allowed.",
+      "requirements": [
+        "Return 0 when a request is allowed now. Asking how long to wait doesn’t count as a request.",
+        "Some requests are more work. allow(user, cost) and wait(user, cost) take a cost, and a request with cost 5 counts as five.",
+        "Return None when a request can never be allowed."
+      ],
+      "examples": [
+        {
+          "request": "wait(\"ana\") 20 seconds after ten requests at once",
+          "answer": "40"
+        },
+        {
+          "request": "wait(\"ana\", 11)",
+          "answer": "None"
+        }
+      ]
+    },
+    {
+      "title": "Run on several servers",
+      "summary": "The website now runs on several servers, so users get 10 requests on each of them. Count requests in the new file store.py, which all servers share.",
+      "requirements": [
+        "Two servers often handle requests of the same user at the same moment.",
+        "The store sometimes raises Unavailable. The website has to keep working then.",
+        "While the store is away, one user still shouldn’t be able to slow down a server for everyone."
+      ],
+      "examples": [
+        {
+          "request": "five requests on one server and six on another",
+          "answer": "the last one gets False"
+        },
+        {
+          "request": "Ana’s first request while the store is away",
+          "answer": "True"
+        }
+      ]
+    }
+  ]
+}

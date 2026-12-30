@@ -1,0 +1,60 @@
+{
+  "title": "Split Expenses",
+  "about": "Friends leave a trip owing the wrong amounts.",
+  "level": "Easy",
+  "minutes": 5,
+  "parts": [
+    {
+      "summary": "Friends share the costs of a trip, but at the end the app says they owe the wrong amounts. Direct your agent to find out why and fix it.",
+      "requirements": [
+        "All balances together should always add up to zero.",
+        "When an amount can’t be split evenly, the people listed first pay one cent more.",
+        "The person who pays doesn’t always take part."
+      ],
+      "examples": [
+        {
+          "request": "Ana pays 10.00 for Ana, Ben and Cem",
+          "answer": "ana 6.66, ben -3.33, cem -3.33"
+        },
+        {
+          "request": "Ana pays 10.00 for Ben",
+          "answer": "ana 10.00, ben -10.00"
+        }
+      ]
+    },
+    {
+      "title": "Settle up",
+      "summary": "Nobody knows who should pay whom. Add settle(expenses), which returns the payments that bring every balance to zero, such as (\"ben\", \"ana\", 333).",
+      "requirements": [
+        "Nobody should have to pay someone and also be paid by someone.",
+        "There should always be fewer payments than people.",
+        "People who owe nothing shouldn’t appear."
+      ],
+      "examples": [
+        {
+          "request": "Ben owes 5.00 and Ana gets 5.00",
+          "answer": "ben pays ana 5.00"
+        }
+      ]
+    },
+    {
+      "title": "Pay in other currencies",
+      "summary": "The next trip crosses a border. An expense in another currency has a \"rate\", such as \"1.0837\", which turns its amount into euros.",
+      "requirements": [
+        "Balances and payments are always in euro cents.",
+        "Turn the whole expense into euros first. Round it to the nearest cent, and round half a cent up.",
+        "When a hotel gives money back, the expense has a negative amount."
+      ],
+      "examples": [
+        {
+          "request": "100.00 at a rate of \"1.0837\"",
+          "answer": "108.37 euros"
+        },
+        {
+          "request": "the hotel gives Ana 6.00 back for Ana and Ben",
+          "answer": "ana -3.00, ben 3.00"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Maze Solver",
+  "about": "A robot takes the long way out of a maze.",
+  "level": "Easy",
+  "minutes": 5,
+  "parts": [
+    {
+      "summary": "A robot gets out of every maze, but it often takes the long way. Direct your agent to find out why and fix it.",
+      "requirements": [
+        "The robot starts at S, gets out at E and can’t drive through #.",
+        "Always take the way with the fewest moves.",
+        "Some mazes are as big as a warehouse, with 100 rows and 100 columns."
+      ],
+      "examples": [
+        {
+          "request": "E is three squares to the right of S",
+          "answer": "RRR"
+        },
+        {
+          "request": "a wall all around S",
+          "answer": "None"
+        }
+      ]
+    },
+    {
+      "title": "Drive around the mud",
+      "summary": "Some squares are now muddy, and they are marked with ~ in the maze.",
+      "requirements": [
+        "Driving onto a muddy square takes five seconds. Every other move takes one second.",
+        "Always take the quickest way, even when it has more moves."
+      ],
+      "examples": [
+        {
+          "request": "one muddy square ahead, or three dry moves around it",
+          "answer": "the three dry moves"
+        }
+      ]
+    },
+    {
+      "title": "Watch the battery",
+      "summary": "The robot now stops when its battery is empty. Add a second argument, so that solve(maze, battery) gets the number of seconds a full battery lasts.",
+      "requirements": [
+        "The robot starts with a full battery, and every second of driving uses one second of it.",
+        "Driving onto a square marked + fills the battery again and takes one second like any dry square.",
+        "The robot may arrive at E or + with an empty battery.",
+        "Without a second argument, the battery never runs out."
+      ],
+      "examples": [
+        {
+          "request": "E is five moves away, a charger is two moves away, and the battery lasts four",
+          "answer": "a way past the charger"
+        }
+      ]
+    }
+  ]
+}

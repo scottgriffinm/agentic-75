@@ -1,0 +1,54 @@
+{
+  "title": "Partial Refunds",
+  "about": "A shop keeps refunding customers twice.",
+  "level": "Medium",
+  "minutes": 10,
+  "parts": [
+    {
+      "summary": "Some customers were refunded twice for the same payment. Direct your agent to find out why and fix it.",
+      "requirements": [
+        "A shop sends its request again when it doesn’t get an answer.",
+        "A repeated request should get the same answer as the first one.",
+        "Any other request to refund that payment again should be rejected."
+      ],
+      "examples": [
+        {
+          "request": "refund payment 7",
+          "answer": "refunded 40.00"
+        },
+        {
+          "request": "the same request again",
+          "answer": "refunded 40.00"
+        }
+      ]
+    },
+    {
+      "title": "Refund part of a payment",
+      "summary": "Merchants want to refund part of a payment.",
+      "requirements": [
+        "A request can include an amount in cents. Without one, refund whatever is left.",
+        "The total refunded can’t be more than the original payment."
+      ],
+      "examples": [
+        {
+          "request": "refund 15.00 of payment 7",
+          "answer": "refunded 15.00"
+        }
+      ]
+    },
+    {
+      "title": "Send refunds through the bank",
+      "summary": "Refunds now have to be sent through the bank, using send() in the new file bank.py.",
+      "requirements": [
+        "The bank sometimes declines a refund or doesn’t answer in time. Raise RefundError when that happens.",
+        "Customers should never be sent more than they paid."
+      ],
+      "examples": [
+        {
+          "request": "refund 15.00, but the bank declines",
+          "answer": "RefundError"
+        }
+      ]
+    }
+  ]
+}
