@@ -1,8 +1,6 @@
 # Agentic 75
 
-The interview questions to practice when you're allowed to use an AI agent.
-
-More companies now let you use an AI agent in the coding interview. This is one place to practice for that: the best problems we can find, whoever wrote them.
+The Blind 75 for agentic engineering interviews: the best problems we can find, whoever wrote them.
 
 **10 of 75 chosen so far.** [Help pick the rest.](#help-make-the-75)
 
