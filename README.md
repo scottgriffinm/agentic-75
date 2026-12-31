@@ -48,7 +48,7 @@ There are three types, based on what companies ask you to do in real interviews:
 | [Delivery Dispatch](problems/dispatch) | Design and build the system that sends drivers to food orders | Build | Hard | [DoorDash](https://aicodinginterview.com/blog/doordash-ai-interview/), [Meta](https://www.hellointerview.com/blog/meta-ai-enabled-coding) |
 | [Order Updates](problems/updates) | Design and build a service that tells thousands of shops when an order changes | Build | Hard | [OpenAI](https://dev.to/interviewasked/what-ai-assisted-coding-interviews-actually-ask-112-real-prompts-from-the-last-3-months-55h7) |
 
-We write every problem ourselves. Most of the links are reports from candidates, which the companies haven't confirmed.
+Most of the links are reports from candidates, which the companies haven't confirmed.
 
 ## How to practice
 
