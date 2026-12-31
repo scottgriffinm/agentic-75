@@ -2,6 +2,8 @@
 
 Fix · Hard · [All problems](../../README.md#problems)
 
+Inspired by: [Stripe](https://github.com/kevin-2023-code/Tech-Interview-Questions/blob/main/companies/stripe/README.md)
+
 A bank approved payments with cards that were reported stolen. Direct your agent to find out why and fix it.
 
 - Every payment gets one answer, which is approve, review or block.

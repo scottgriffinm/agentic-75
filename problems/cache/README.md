@@ -2,6 +2,8 @@
 
 Fix · Easy · [All problems](../../README.md#problems)
 
+Inspired by: [Shopify](https://www.hellointerview.com/blog/shopify-ai-enabled-coding)
+
 The weather app sometimes shows yesterday’s forecast. Direct your agent to find out why and fix it.
 
 - The weather service makes a new forecast every hour.

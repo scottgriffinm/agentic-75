@@ -16,7 +16,7 @@ Open an issue first, so we can talk about the idea before you spend an evening o
 
 A good problem has something an agent is likely to miss, and a person can find by thinking about who uses it. Every problem has:
 
-- `problem.json`: the task, one or two follow-ups, and three questions an interviewer might ask
+- `problem.json`: the task, one or two follow-ups, three questions an interviewer might ask, and links to the interviews that inspired it
 - `1`: the starting code. `2` and `3`: files the follow-ups add, if any
 - `hidden_tests.py`: the checks for the task and each follow-up
 - `solution`: one good answer to all of it

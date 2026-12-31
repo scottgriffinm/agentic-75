@@ -2,6 +2,8 @@
 
 Fix · Hard · [All problems](../../README.md#problems)
 
+Inspired by: [Bloomberg](https://github.com/kevin-2023-code/Tech-Interview-Questions/blob/main/companies/bloomberg/README.md), [Adobe](https://github.com/kevin-2023-code/Tech-Interview-Questions/blob/main/companies/adobe/README.md)
+
 A cinema sold the same seat to two people. Direct your agent to find out why and fix it.
 
 - The website runs on several servers, and many people book the same show at the same moment.

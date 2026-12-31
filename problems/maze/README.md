@@ -2,6 +2,8 @@
 
 Fix · Easy · [All problems](../../README.md#problems)
 
+Inspired by: [Meta](https://www.hellointerview.com/blog/meta-ai-enabled-coding)
+
 A robot gets out of every maze, but it often takes the long way. Direct your agent to find out why and fix it.
 
 - The robot starts at S, gets out at E and can’t drive through #.

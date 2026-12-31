@@ -2,6 +2,8 @@
 
 Fix · Medium · [All problems](../../README.md#problems)
 
+Inspired by: [Meta](https://www.hellointerview.com/blog/meta-ai-enabled-coding)
+
 A social app suggested people that users had blocked. Direct your agent to find out why and fix it.
 
 - Suggest friends of friends, and start with the people who have the most friends in common.

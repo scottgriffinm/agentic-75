@@ -3,6 +3,12 @@
   "about": "Show the most relevant products first in a shop's search",
   "kind": "Fix",
   "level": "Medium",
+  "sources": [
+    {
+      "company": "Amazon",
+      "link": "https://github.com/kevin-2023-code/Tech-Interview-Questions/blob/main/companies/amazon/README.md"
+    }
+  ],
   "parts": [
     {
       "summary": "People who search the shop for shoes see socks first. Direct your agent to find out why and fix it.",

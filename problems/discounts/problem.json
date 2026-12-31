@@ -3,6 +3,12 @@
   "about": "Decide if a coworker’s change to an online shop is ready to ship",
   "kind": "Review",
   "level": "Medium",
+  "sources": [
+    {
+      "company": "Sierra",
+      "link": "https://sierra.ai/blog/the-ai-native-interview"
+    }
+  ],
   "parts": [
     {
       "summary": "Your coworker Sam used an agent to add discount codes to our online shop, and wants to ship them today. Review the change and tell your interviewer what you’d say to Sam. Then get it ready to ship.",

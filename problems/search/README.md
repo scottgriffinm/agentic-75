@@ -2,6 +2,8 @@
 
 Fix · Medium · [All problems](../../README.md#problems)
 
+Inspired by: [Amazon](https://github.com/kevin-2023-code/Tech-Interview-Questions/blob/main/companies/amazon/README.md)
+
 People who search the shop for shoes see socks first. Direct your agent to find out why and fix it.
 
 - Only show products that have every word of the search in their name or description.

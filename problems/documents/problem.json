@@ -1,0 +1,67 @@
+{
+  "title": "Shared Documents",
+  "about": "Stop strangers from opening private documents",
+  "kind": "Fix",
+  "level": "Medium",
+  "sources": [
+    {
+      "company": "Capital One",
+      "link": "https://www.fastprep.io/experience/capital-one-tip-agentic-coding-round-2026-16-experiences-3wxmoy0xvf"
+    },
+    {
+      "company": "Vanta",
+      "link": "https://dev.to/interviewasked/what-ai-assisted-coding-interviews-actually-ask-112-real-prompts-from-the-last-3-months-55h7"
+    }
+  ],
+  "parts": [
+    {
+      "summary": "A customer changed the number in the address of our website, and read a document from another company. Direct your agent to find out how and fix it.",
+      "requirements": [
+        "Only the owner can open a private document. Team documents are for everyone who is in that team right now.",
+        "Whoever can open a document can also edit it and comment on it.",
+        "People shouldn’t be able to find out that a document they can’t open exists."
+      ],
+      "examples": [
+        {
+          "request": "Cem opens Ana’s private document",
+          "answer": "NotFound, the same as for a document that doesn’t exist"
+        }
+      ]
+    },
+    {
+      "title": "Share a document",
+      "summary": "People want to share documents with someone from another team. Add share(person, id, other, how), where how is \"view\" or \"edit\", and stop_sharing(person, id, other).",
+      "requirements": [
+        "Only the owner can share a document or stop sharing it.",
+        "People who can view a document can comment on it, but not edit it.",
+        "Raise NotAllowed, a new error, when someone can see a document but can’t do what they tried."
+      ],
+      "examples": [
+        {
+          "request": "Ana lets Cem view her document, and Cem edits it",
+          "answer": "NotAllowed"
+        }
+      ]
+    },
+    {
+      "title": "Share a folder",
+      "summary": "Some people share a hundred documents one by one. Add create_folder(person, title, inside=None), which returns a number, move(person, id, folder) and share_folder(person, folder, other, how).",
+      "requirements": [
+        "Sharing a folder shares everything in it, also the folders inside it and what’s added later.",
+        "When someone can view a document but edit its folder, or the other way around, they can edit.",
+        "Only the owner of a document can move it, and only into their own folders. Moving it to None takes it out."
+      ],
+      "examples": [
+        {
+          "request": "Ana shares a folder with Cem, and later puts a document into it",
+          "answer": "Cem can open the document"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    "Someone adds a new function to this file next month. What stops them from making the same mistake?",
+    "Which ways to leak a document did your agent miss, and how did you find them?",
+    "We have ten million documents. Which part of your code gets slow first?"
+  ]
+}

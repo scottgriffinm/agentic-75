@@ -2,6 +2,8 @@
 
 Build · Hard · [All problems](../../README.md#problems)
 
+Inspired by: [OpenAI](https://dev.to/interviewasked/what-ai-assisted-coding-interviews-actually-ask-112-real-prompts-from-the-last-3-months-55h7)
+
 We deliver parcels for thousands of online shops. Build the service that tells each shop when one of its orders changes. Our website calls accept(update), and our machines call work() again and again to send the updates.
 
 - A customer is waiting while accept() runs, so it can’t wait for a shop.

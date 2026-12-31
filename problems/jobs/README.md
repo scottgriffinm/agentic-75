@@ -2,6 +2,8 @@
 
 Fix · Hard · [All problems](../../README.md#problems)
 
+Inspired by: [OpenAI](https://github.com/kevin-2023-code/Tech-Interview-Questions/blob/main/companies/openai/README.md)
+
 Every night a company runs a list of jobs, and some of them start before the jobs they need. Direct your agent to find out why and fix it.
 
 - A job can only run after every job in its "after" list.

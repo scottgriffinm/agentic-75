@@ -57,6 +57,14 @@ class Practice(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 practice.start("cache", desk)
 
+    def test_your_own_files_do_not_slow_the_tests_down(self):
+        with tempfile.TemporaryDirectory() as home:
+            desk = Path(home) / "cards"
+            practice.start("cards", desk)
+            shutil.copytree(practice.PROBLEMS / "cards" / "solution", desk, dirs_exist_ok=True)
+            (desk / "scratch.py").write_text("import time\ntime.sleep(5)\n", encoding="utf-8")
+            self.assertTrue(all(r["ok"] for r in practice.check("cards", desk)))
+
     def test_your_agent_opens_in_the_practice_folder(self):
         for system, opener in (("darwin", "open"), ("linux", "xterm")):
             with self.subTest(system), tempfile.TemporaryDirectory() as home:
@@ -108,12 +116,19 @@ class Practice(unittest.TestCase):
 
     def test_the_readme_lists_every_problem_as_it_is(self):
         readme = (practice.ROOT / "README.md").read_text(encoding="utf-8")
-        self.assertIn(f"{len(practice.names())} problems so far", readme)
         self.assertLess(readme.index("## Problems"), readme.index("## How to practice"))
         for name in practice.names():
             problem = practice.load(name)
-            row = f"| [{problem['title']}](problems/{name}) | {problem['about']} | {problem['kind']} | {problem['level']} |"
+            row = f"| [{problem['title']}](problems/{name}) | {problem['about']} | {problem['kind']} | {problem['level']} | {practice.sources(name)} |"
             self.assertIn(row, readme)
+
+    def test_every_problem_says_where_it_comes_from(self):
+        for name in practice.names():
+            with self.subTest(name):
+                sources = practice.load(name)["sources"]
+                self.assertTrue(sources)
+                self.assertTrue(all(s["company"] and s["link"].startswith("https://") for s in sources))
+                self.assertIn(practice.sources(name), practice.page(name))
 
     def test_links_inside_the_repo_work(self):
         for page in practice.ROOT.rglob("*.md"):

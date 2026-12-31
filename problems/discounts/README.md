@@ -2,6 +2,8 @@
 
 Review · Medium · [All problems](../../README.md#problems)
 
+Inspired by: [Sierra](https://sierra.ai/blog/the-ai-native-interview)
+
 Your coworker Sam used an agent to add discount codes to our online shop, and wants to ship them today. Review the change and tell your interviewer what you’d say to Sam. Then get it ready to ship.
 
 - The change is already in the code. change.diff shows what Sam’s agent changed.

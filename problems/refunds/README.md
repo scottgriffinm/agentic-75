@@ -2,6 +2,8 @@
 
 Fix · Medium · [All problems](../../README.md#problems)
 
+Inspired by: [Capital One](https://www.fastprep.io/experience/capital-one-tip-agentic-coding-round-2026-16-experiences-3wxmoy0xvf)
+
 Some customers were refunded twice for the same payment. Direct your agent to find out why and fix it.
 
 - A shop sends its request again when it doesn’t get an answer.

@@ -7,7 +7,7 @@
   <img src="images/interview-light.svg" alt="How an agentic interview works: the interviewer gives you a problem and you tell your AI agent what to do. Your AI agent works in the environment, which holds the project's code and tests. The interviewer reviews the code, asks you about it, and gives you the next problem.">
 </picture>
 
-Like the [Blind 75](https://www.teamblind.com/post/New-Year-Gift---Curated-List-of-Top-75-LeetCode-Questions-to-Save-Your-Time-OaM1orEU), but for interviews where you use an AI agent. There are 12 problems so far, and we'd love [your ideas](#contributing) for the rest.
+Like the [Blind 75](https://www.teamblind.com/post/New-Year-Gift---Curated-List-of-Top-75-LeetCode-Questions-to-Save-Your-Time-OaM1orEU), but for interviews where you use an AI agent. Every problem is inspired by a real interview, and links to where we found it.
 
 ## Table of contents
 
@@ -27,20 +27,28 @@ There are three types, based on what companies ask you to do in real interviews:
 - **Fix:** find out what's wrong in a project and fix it
 - **Review:** decide if code that somebody else's agent wrote is ready to ship
 
-| Problem | Description | Type | Difficulty |
-| :--- | :--- | :--- | :--- |
-| [Maze Solver](problems/maze) | Help a robot find the fastest way out of a maze | Fix | Easy |
-| [Split Expenses](problems/expenses) | Work out who owes whom after a group trip | Fix | Easy |
-| [Cache](problems/cache) | Keep a weather app up to date without paying for extra requests | Fix | Easy |
-| [Partial Refunds](problems/refunds) | Stop a payment service from refunding customers twice | Fix | Medium |
-| [Product Search](problems/search) | Show the most relevant products first in a shop's search | Fix | Medium |
-| [Rate Limiter](problems/limiter) | Stop one user from slowing a website down for everyone | Fix | Medium |
-| [Friend Suggestions](problems/friends) | Suggest new friends without showing people the user blocked | Fix | Medium |
-| [Discount Codes](problems/discounts) | Decide if a coworker’s change to an online shop is ready to ship | Review | Medium |
-| [Seat Booking](problems/seats) | Stop a cinema from selling the same seat twice | Fix | Hard |
-| [Transaction Rules](problems/rules) | Block payments made with stolen bank cards | Fix | Hard |
-| [Job Scheduler](problems/jobs) | Run a company's nightly jobs in the right order | Fix | Hard |
-| [Order Updates](problems/updates) | Design and build a service that tells thousands of shops when an order changes | Build | Hard |
+| Problem | Description | Type | Difficulty | Inspired by |
+| :--- | :--- | :--- | :--- | :--- |
+| [Maze Solver](problems/maze) | Help a robot find the fastest way out of a maze | Fix | Easy | [Meta](https://www.hellointerview.com/blog/meta-ai-enabled-coding) |
+| [Cache](problems/cache) | Keep a weather app up to date without paying for extra requests | Fix | Easy | [Shopify](https://www.hellointerview.com/blog/shopify-ai-enabled-coding) |
+| [Card Game](problems/cards) | Fix a card game, then teach the computer to win it | Fix | Medium | [Meta](https://www.hellointerview.com/blog/meta-ai-enabled-coding) |
+| [Product Search](problems/search) | Show the most relevant products first in a shop's search | Fix | Medium | [Amazon](https://github.com/kevin-2023-code/Tech-Interview-Questions/blob/main/companies/amazon/README.md) |
+| [Friend Suggestions](problems/friends) | Suggest new friends without showing people the user blocked | Fix | Medium | [Meta](https://www.hellointerview.com/blog/meta-ai-enabled-coding) |
+| [Partial Refunds](problems/refunds) | Stop a payment service from refunding customers twice | Fix | Medium | [Capital One](https://www.fastprep.io/experience/capital-one-tip-agentic-coding-round-2026-16-experiences-3wxmoy0xvf) |
+| [Shared Documents](problems/documents) | Stop strangers from opening private documents | Fix | Medium | [Capital One](https://www.fastprep.io/experience/capital-one-tip-agentic-coding-round-2026-16-experiences-3wxmoy0xvf), [Vanta](https://dev.to/interviewasked/what-ai-assisted-coding-interviews-actually-ask-112-real-prompts-from-the-last-3-months-55h7) |
+| [Rate Limiter](problems/limiter) | Stop one user from slowing a website down for everyone | Fix | Medium | [Okta](https://github.com/kevin-2023-code/Tech-Interview-Questions/blob/main/companies/okta/README.md) |
+| [Warehouse Robots](problems/robots) | Drive robots around a warehouse without a crash | Build | Medium | [Shopify](https://www.hellointerview.com/blog/shopify-ai-enabled-coding) |
+| [Payment Matching](problems/matching) | Find out which customers have paid their invoices | Build | Medium | [Stripe](https://github.com/kevin-2023-code/Tech-Interview-Questions/blob/main/companies/stripe/README.md) |
+| [Support Agent](problems/agent) | Build an AI agent that helps the customers of a shop | Build | Medium | [Meta](https://github.com/kevin-2023-code/Tech-Interview-Questions/blob/main/companies/meta/README.md), [Cohere](https://github.com/ombharatiya/FAANG-Coding-Interview-Questions/blob/main/AI-Companies-Interview-Questions.md), [Cresta](https://github.com/kevin-2023-code/Tech-Interview-Questions/blob/main/companies/cresta/README.md) |
+| [Discount Codes](problems/discounts) | Decide if a coworker’s change to an online shop is ready to ship | Review | Medium | [Sierra](https://sierra.ai/blog/the-ai-native-interview) |
+| [Seat Booking](problems/seats) | Stop a cinema from selling the same seat twice | Fix | Hard | [Bloomberg](https://github.com/kevin-2023-code/Tech-Interview-Questions/blob/main/companies/bloomberg/README.md), [Adobe](https://github.com/kevin-2023-code/Tech-Interview-Questions/blob/main/companies/adobe/README.md) |
+| [Transaction Rules](problems/rules) | Block payments made with stolen bank cards | Fix | Hard | [Stripe](https://github.com/kevin-2023-code/Tech-Interview-Questions/blob/main/companies/stripe/README.md) |
+| [Magnet Words](problems/words) | Choose the words that use the most letter magnets on a fridge | Fix | Hard | [Meta](https://www.hellointerview.com/blog/meta-ai-enabled-coding) |
+| [Job Scheduler](problems/jobs) | Run a company's nightly jobs in the right order | Fix | Hard | [OpenAI](https://github.com/kevin-2023-code/Tech-Interview-Questions/blob/main/companies/openai/README.md) |
+| [Delivery Dispatch](problems/dispatch) | Design and build the system that sends drivers to food orders | Build | Hard | [DoorDash](https://aicodinginterview.com/blog/doordash-ai-interview/), [Meta](https://www.hellointerview.com/blog/meta-ai-enabled-coding) |
+| [Order Updates](problems/updates) | Design and build a service that tells thousands of shops when an order changes | Build | Hard | [OpenAI](https://dev.to/interviewasked/what-ai-assisted-coding-interviews-actually-ask-112-real-prompts-from-the-last-3-months-55h7) |
+
+We write every problem ourselves. Most of the links are reports from candidates, which the companies haven't confirmed.
 
 ## How to practice
 

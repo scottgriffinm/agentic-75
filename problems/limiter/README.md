@@ -2,6 +2,8 @@
 
 Fix · Medium · [All problems](../../README.md#problems)
 
+Inspired by: [Okta](https://github.com/kevin-2023-code/Tech-Interview-Questions/blob/main/companies/okta/README.md)
+
 One user sent thousands of requests, and the website stopped answering everyone. Direct your agent to find out why and fix it.
 
 - Every user can make 10 requests in any 60 seconds.

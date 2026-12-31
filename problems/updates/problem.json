@@ -3,6 +3,12 @@
   "about": "Design and build a service that tells thousands of shops when an order changes",
   "kind": "Build",
   "level": "Hard",
+  "sources": [
+    {
+      "company": "OpenAI",
+      "link": "https://dev.to/interviewasked/what-ai-assisted-coding-interviews-actually-ask-112-real-prompts-from-the-last-3-months-55h7"
+    }
+  ],
   "parts": [
     {
       "summary": "We deliver parcels for thousands of online shops. Build the service that tells each shop when one of its orders changes. Our website calls accept(update), and our machines call work() again and again to send the updates.",

@@ -1,0 +1,67 @@
+{
+  "title": "Delivery Dispatch",
+  "about": "Design and build the system that sends drivers to food orders",
+  "kind": "Build",
+  "level": "Hard",
+  "sources": [
+    {
+      "company": "DoorDash",
+      "link": "https://aicodinginterview.com/blog/doordash-ai-interview/"
+    },
+    {
+      "company": "Meta",
+      "link": "https://www.hellointerview.com/blog/meta-ai-enabled-coding"
+    }
+  ],
+  "parts": [
+    {
+      "summary": "We deliver food from restaurants. Build the system that decides which driver we ask to deliver which order. The driver’s app shows them what offers() returns.",
+      "requirements": [
+        "The order that has waited longest goes first, and the driver who’s closest to the restaurant gets it.",
+        "A driver has one offer or one order at a time.",
+        "An offer stays with its driver until they answer, even when someone closer comes online."
+      ],
+      "examples": [
+        {
+          "request": "Ana is two minutes away from the restaurant and Ben is five",
+          "answer": "Ana gets the offer"
+        }
+      ]
+    },
+    {
+      "title": "Drivers who say no",
+      "summary": "The food gets cold, because some drivers don’t want an order or don’t look at their phone. Add decline(driver).",
+      "requirements": [
+        "When a driver says no, ask the next closest one. No answer within 60 seconds after offers() first showed it is also a no. A yes after that is too late, so raise ValueError.",
+        "Don’t ask anyone twice for the same order, unless everyone who’s online has said no. Wait for the ones who are busy.",
+        "When a driver goes offline before the order is delivered, someone else gets it. It keeps its place in the line."
+      ],
+      "examples": [
+        {
+          "request": "Ana doesn’t answer for a minute",
+          "answer": "Ben gets the offer"
+        }
+      ]
+    },
+    {
+      "title": "Two orders at once",
+      "summary": "In the evening there are more orders than drivers. A driver who’s on the way to a restaurant could take a second order from there. Add picked_up(driver), which is called when they leave the restaurant.",
+      "requirements": [
+        "Offer it to them before anyone else, when the two customers are at most five minutes apart.",
+        "Two orders are the most a driver can take, and nothing is added after they leave. An offer they haven’t answered by then goes to someone else.",
+        "They deliver the order they accepted first, then the other one. delivered(driver) is called once for each."
+      ],
+      "examples": [
+        {
+          "request": "Ana is on the way to the pizza place, and a neighbor of her customer orders there too",
+          "answer": "Ana gets the offer"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    "When is the closest driver the wrong choice?",
+    "Two servers run this at the same moment. What goes wrong, and how would you fix it?",
+    "A customer calls because their food never came. What would you want to look up, and does your code keep it?"
+  ]
+}

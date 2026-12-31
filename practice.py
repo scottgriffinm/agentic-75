@@ -62,10 +62,14 @@ def task(problem, part):
     return "\n".join(lines) + "\n"
 
 
+def sources(name):
+    return ", ".join(f"[{s['company']}]({s['link']})" for s in load(name)["sources"])
+
+
 def page(name):
     problem = load(name)
     first, *later = problem["parts"]
-    lines = [f"# {problem['title']}", "", f"{problem['kind']} · {problem['level']} · [All problems](../../README.md#problems)", ""]
+    lines = [f"# {problem['title']}", "", f"{problem['kind']} · {problem['level']} · [All problems](../../README.md#problems)", "", f"Inspired by: {sources(name)}", ""]
     lines += describe(first) + ["", "## Practice", "", "Paste this into your coding agent, and it will interview you on this problem:", ""]
     lines += ["```text", prompt(name), "```", "", "## Follow-ups", ""]
     for number, stage in enumerate(later, 1):

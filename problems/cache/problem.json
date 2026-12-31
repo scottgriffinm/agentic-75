@@ -3,6 +3,12 @@
   "about": "Keep a weather app up to date without paying for extra requests",
   "kind": "Fix",
   "level": "Easy",
+  "sources": [
+    {
+      "company": "Shopify",
+      "link": "https://www.hellointerview.com/blog/shopify-ai-enabled-coding"
+    }
+  ],
   "parts": [
     {
       "summary": "The weather app sometimes shows yesterday’s forecast. Direct your agent to find out why and fix it.",

@@ -28,6 +28,8 @@ def check(stage, group):
 space = {"check": check}
 with open(sys.argv[1], encoding="utf-8") as file:
     exec(file.read(), space)
+problem = os.path.dirname(os.path.abspath(sys.argv[1]))
+ours = {os.path.basename(path)[:-3] for path in glob.glob(os.path.join(glob.escape(problem), "*", "*.py"))}
 modules = [name[:-3] for name in sorted(glob.glob("*.py")) if not name.startswith(("_", "test"))]
 signal.signal(signal.SIGALRM, stuck)
 for stage, group, f in checks:
@@ -38,7 +40,7 @@ for stage, group, f in checks:
         space.pop(module, None)
     signal.setitimer(signal.ITIMER_REAL, SECONDS)
     try:
-        for module in modules:
+        for module in filter(ours.__contains__, modules):
             try:
                 space[module] = __import__(module)
             except Exception:
